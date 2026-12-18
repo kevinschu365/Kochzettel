@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kochzettel</title>
+<meta name="description" content="Rezepte, Aldi-Einkaufsliste zum Abhaken und Kochanleitung mit Timer.">
+<meta name="theme-color" content="#23824a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kochzettel">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1712);--card:light-dark(#eef7f1,#18241c);--ink:light-dark(#14231a,#eef7f1);--soft:light-dark(#566a5d,#a9c0b1);--red:#23824a;--red2:light-dark(#1b6b3c,#7fe0a6);--yel:#ffc93c;--grn:light-dark(#1b6b3c,#4cc27e);--line:light-dark(#d3e8da,#2a3d30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+a{color:var(--red2)}
+header{background:var(--red);color:#fff;padding:calc(env(safe-area-inset-top) + 18px) 20px 22px}
+.wrap{max-width:760px;margin:0 auto}
+header .wrap{display:flex;align-items:center;gap:16px}
+header h1{font-size:40px;line-height:1.05;font-weight:800;margin:0;flex:1}
+header p{margin:4px 0 0;opacity:.9;font-size:17px}
+header svg{width:84px;height:84px;flex:none}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:#fff;font-weight:500;font-size:18px;padding:0 4px;margin-left:-4px}
+main{padding:18px 16px calc(env(safe-area-inset-bottom) + 40px)}
+h2{font-size:26px;line-height:1.15;margin:26px 0 12px;font-weight:700}
+.cards{display:grid;gap:14px}
+.rc{display:block;width:100%;text-align:left;background:var(--card);border-radius:22px;padding:20px;border:2px solid var(--line)}
+.rc.neu{border-color:var(--yel);border-width:3px}
+.rc h3{font-size:25px;line-height:1.15;margin:0 0 6px;font-weight:700}
+.rc p{margin:0 0 12px;color:var(--soft);font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:var(--bg);border-radius:99px;padding:4px 12px;font-size:15px;font-weight:500}
+.pill.y{background:var(--yel);color:#2a1d00}
+.hint{background:var(--card);border-radius:22px;padding:20px;font-size:17px;color:var(--soft);border:2px dashed var(--line)}
+.hint b{color:var(--ink)}
+.empty{color:var(--soft);font-size:17px;margin:0}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--card);padding:6px;border-radius:18px;position:sticky;top:8px;z-index:5;margin-top:4px}
+.tabs button{min-height:54px;border-radius:14px;font-weight:700;font-size:19px}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.por{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:18px;padding:6px 8px;margin:16px 0 4px}
+.por span{flex:1;font-weight:500;padding-left:8px}
+.por b{min-width:2.2em;text-align:center;font-size:24px}
+.rnd{width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;font-size:30px;font-weight:700;line-height:1}
+.big{display:block;width:100%;min-height:62px;border-radius:18px;background:var(--red);color:#fff;font-weight:700;font-size:21px;margin:14px 0}
+.big.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;background:var(--yel);color:#2a1d00;border-radius:18px;padding:14px 18px;margin:16px 0;font-weight:500}
+.sum strong{font-size:30px}
+.sec{font-size:15px;color:var(--soft);font-weight:700;margin:22px 4px 6px}
+.li{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 12px;border-radius:16px;min-height:72px;border-bottom:1px solid var(--line)}
+.box{flex:none;width:38px;height:38px;border-radius:11px;border:3px solid var(--red2);display:grid;place-items:center}
+.li.ok .box{background:var(--grn);border-color:var(--grn)}
+.li.ok .box::after{content:"";width:10px;height:18px;border:solid #fff;border-width:0 4px 4px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.li .t{flex:1}
+.li .t b{display:block;font-weight:500;font-size:20px;line-height:1.25}
+.li .t small{display:block;color:var(--soft);font-size:15px}
+.li .pr{font-weight:700;white-space:nowrap}
+.li.ok .t b,.li.ok .pr{text-decoration:line-through;opacity:.5}
+.li.home .box{border-color:var(--soft);border-style:dashed}
+.zl{list-style:none;padding:0;margin:8px 0}
+.zl li{display:flex;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line)}
+.zl li b{min-width:5.5em;font-weight:700}
+.steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:4px 2px 10px;scrollbar-width:none}
+.steps::-webkit-scrollbar{display:none}
+.st{flex:0 0 100%;scroll-snap-align:center;background:var(--card);border-radius:24px;padding:22px;border:2px solid var(--line);min-height:56vh;display:flex;flex-direction:column}
+.st .n{font-size:16px;color:var(--soft);font-weight:700}
+.st h3{font-size:30px;line-height:1.1;margin:6px 0 12px}
+.st p{font-size:23px;line-height:1.45;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:auto 0 12px}
+.chip{background:var(--bg);border-radius:12px;padding:6px 12px;font-size:17px}
+.chip b{font-weight:700}
+.tm{min-height:62px;border-radius:18px;background:var(--yel);color:#2a1d00;font-weight:700;font-size:22px;width:100%}
+.tm.run{background:var(--red);color:#fff}
+.tm.done{background:var(--grn);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-top:12px}
+.nav button{min-height:62px;border-radius:18px;background:var(--card);border:2px solid var(--line);font-weight:700;font-size:20px}
+.nav button:disabled{opacity:.35}
+.nav span{color:var(--soft);font-weight:500}
+.src{font-size:15px;color:var(--soft);margin-top:24px}
+.del{color:var(--soft);font-size:16px;text-decoration:underline;min-height:44px;margin-top:8px}
+.msg{background:var(--card);border-radius:16px;padding:14px 16px;font-size:16px;color:var(--soft);margin-bottom:14px}
+dialog{border:0;border-radius:22px;padding:22px;background:var(--bg);color:var(--ink);max-width:420px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog p{font-size:20px;margin:0 0 16px}
+.dlg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dlg button{min-height:56px;border-radius:16px;font-weight:700;background:var(--card)}
+.dlg button.r{background:var(--red);color:#fff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap" id="hd"><div style="flex:1"><h1>Kochzettel</h1><p>Rezepte, Einkauf, Kochen</p></div></div></header>
+<main><div class="wrap" id="app"><p class="empty">Lade Rezepte …</p></div></main>
+<dialog id="dlg"><p id="dlgT"></p><div class="dlg"><button id="dlgN">Abbrechen</button><button class="r" id="dlgY">Ja</button></div></dialog>
+
+<script>
+{
+const POT='<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M34 30c-4-5 4-9 0-15M50 28c-4-6 4-10 0-17M66 30c-4-5 4-9 0-15" fill="none" stroke="#ffc93c" stroke-width="5" stroke-linecap="round"/><rect x="14" y="40" width="72" height="8" rx="4" fill="#fff"/><path d="M20 50h60v22a14 14 0 0 1-14 14H34a14 14 0 0 1-14-14z" fill="#fff"/><rect x="6" y="54" width="14" height="7" rx="3.5" fill="#fff"/><rect x="80" y="54" width="14" height="7" rx="3.5" fill="#fff"/><path d="M38 66l8 8 15-15" fill="none" stroke="#23824a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>(Math.round(n*100)/100).toLocaleString('de-DE',{style:'currency',currency:'EUR'});
+const fmt=n=>{if(n==null)return'';const r=n>=10?Math.round(n):Math.round(n*4)/4;const w=Math.floor(r),f=r-w;const fr={.25:'¼',.5:'½',.75:'¾'}[f]||'';return(w||!fr?String(w):'')+fr||'0'};
+const $=id=>document.getElementById(id);
+const app=$('app'),hd=$('hd');
+let recipes=[],loaded=false,note='';
+const LS='kochzettel-v1';
+const local=(()=>{try{return JSON.parse(localStorage.getItem(LS))||{}}catch(e){return{}}})();
+const store=()=>{try{localStorage.setItem(LS,JSON.stringify(local))}catch(e){note='Speichern auf dem Gerät klappt gerade nicht.'}};
+const ui={tab:'einkauf',step:0};
+let timer=null;
+
+/* ---------- Daten ---------- */
+const plan=r=>r.plan||{};
+const por=r=>plan(r).portionen||r.standard||1;
+const q={};
+function save(id,patch){ // eine Schreiboperation nach der anderen pro Rezept
+  const r=recipes.find(x=>x.id===id);if(r){r.plan=merge(r.plan||{},patch.plan||{});Object.assign(r,{...patch,plan:r.plan})}
+  render();
+  const l=local[id]=local[id]||{};const{plan:pp,...rest}=patch;Object.assign(l,rest);if(pp)l.plan=merge(l.plan||{},pp);store();
+}
+function merge(a,b){const o={...a};for(const k in b)o[k]=b[k]&&typeof b[k]=='object'&&!Array.isArray(b[k])?merge(a[k]||{},b[k]):b[k];return o}
+
+/* ---------- Ansichten ---------- */
+function route(){const h=location.hash.slice(1);return h.startsWith('r-')?{r:h.slice(2)}:{}}
+function render(){
+  const rt=route();
+  const r=rt.r&&recipes.find(x=>x.id===rt.r);
+  if(r)return detail(r);
+  head('Kochzettel','Rezepte, Einkauf, Kochen',false);
+  const neu=recipes.filter(x=>x.status==='vorschlag'),mine=recipes.filter(x=>x.status!=='vorschlag');
+  let h=note?`<div class="msg">${esc(note)}</div>`:'';
+  if(!loaded){app.innerHTML=h+'<p class="empty">Lade Rezepte …</p>';return}
+  if(neu.length){
+    const s=neu[0].suche;
+    h+=`<h2>Vorschläge${s?' für „'+esc(s)+'“':''}</h2><p class="empty" style="margin:-4px 0 12px">Tipp eins an, schau es dir an und wähl es aus.</p><div class="cards">${neu.map(card).join('')}</div>`;
+  }
+  h+=`<h2>Meine Rezepte</h2>`+(mine.length?`<div class="cards">${mine.map(card).join('')}</div>`:'<p class="empty">Noch keins ausgewählt.</p>');
+  h+=`<h2>Neues Rezept</h2><div class="hint">Schreib Claude im Chat zum Beispiel: <b>„Kochzettel: Ich will heute Gulasch.“</b> Die Vorschläge tauchen dann hier oben auf.</div>`;
+  app.innerHTML=h;
+}
+function card(r){
+  const open=(r.einkauf||[]).filter(e=>!e.v).length;
+  return `<a class="rc ${r.status==='vorschlag'?'neu':''}" href="#r-${esc(r.id)}" style="text-decoration:none;color:inherit"><h3>${esc(r.titel)}</h3><p>${esc(r.kurz)}</p><div class="meta"><span class="pill">${esc(r.zeit)} Min</span><span class="pill">ca. ${eur(total(r,por(r)))}</span>${(r.tags||[]).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}${r.status==='vorschlag'?'<span class="pill y">Vorschlag</span>':''}</div></a>`;
+}
+function head(t,s,back){
+  hd.innerHTML=`<div style="flex:1">${back?'<a class="back" href="#">‹ Alle Rezepte</a>':''}<h1>${esc(t)}</h1>${s?`<p>${esc(s)}</p>`:''}</div>${back?'':POT}`;
+}
+
+/* Einkauf */
+function need(r,e){const k=plan(r).dabei||{};return e.v?!!k[e.k]:!(k[e.k]===false)}
+function packs(e,p){return Math.max(1,Math.ceil(e.b*p/e.pm-0.001))}
+function total(r,p,onlyOpen){const h=plan(r).haken||{};return(r.einkauf||[]).filter(e=>need(r,e)&&!(onlyOpen&&h[e.k])).reduce((s,e)=>s+packs(e,p)*e.p,0)}
+function shop(r){
+  const p=por(r),h=plan(r).haken||{};
+  const buy=(r.einkauf||[]).filter(e=>need(r,e)),home=(r.einkauf||[]).filter(e=>!need(r,e));
+  const groups={};buy.forEach(e=>(groups[e.abt||'Sonstiges']=groups[e.abt||'Sonstiges']||[]).push(e));
+  const open=total(r,p,true);
+  let s=`<div class="sum"><span>${open<total(r,p)-0.001?'Noch offen':'Einkauf gesamt'}</span><strong>${eur(open)}</strong></div>`;
+  for(const g in groups){s+=`<div class="sec">${esc(g)}</div>`+groups[g].map(e=>{const n=packs(e,p);return`<button class="li ${h[e.k]?'ok':''}" data-hk="${esc(e.k)}" aria-pressed="${!!h[e.k]}"><span class="box"></span><span class="t"><b>${n>1?n+' × ':''}${esc(e.n)}</b><small>${esc(e.a)} · ${esc(e.pk)}${e.g?' · Preis geschätzt':''}</small></span><span class="pr">${eur(n*e.p)}</span></button>`}).join('')}
+  if(home.length)s+=`<div class="sec">Hast du wahrscheinlich da · antippen, wenn du es kaufen musst</div>`+home.map(e=>`<button class="li home" data-dk="${esc(e.k)}"><span class="box"></span><span class="t"><b>${esc(e.n)}</b><small>${esc(e.a)} · ${esc(e.pk)}</small></span><span class="pr">${eur(e.p)}</span></button>`).join('');
+  s+=`<p class="src">Aldi-Süd-Preise ca., Stand ${esc(r.preisStand||'')}. Mengen sind auf ganze Packungen aufgerundet.</p>`;
+  if(Object.keys(h).some(k=>h[k]))s+=`<button class="big alt" id="reset">Haken zurücksetzen</button>`;
+  return s;
+}
+/* Kochen */
+function amt(r,z){const p=por(r);const m=z.m==null?null:z.m*p/r.basis;return m==null?(z.e||'etwas'):fmt(m)+(z.e?' '+z.e:'')}
+function cook(r){
+  const st=r.schritte||[],z=r.zutaten||[];
+  let s=`<div class="sec">Zutaten für ${por(r)} ${por(r)==1?'Portion':'Portionen'}</div><ul class="zl">${z.map(x=>`<li><b>${esc(amt(r,x))}</b><span>${esc(x.n)}</span></li>`).join('')}</ul>`;
+  s+=`<div class="sec">Schritt für Schritt · wischen oder Pfeile</div><div class="steps" id="steps">${st.map((x,i)=>`<section class="st" data-i="${i}"><span class="n">Schritt ${i+1} von ${st.length}</span><h3>${esc(x.t)}</h3><p>${esc(x.x)}</p><div class="chips">${(x.z||[]).map(j=>z[j]?`<span class="chip"><b>${esc(amt(r,z[j]))}</b> ${esc(z[j].n)}</span>`:'').join('')}</div>${x.min?`<button class="tm" data-tm="${i}" data-min="${x.min}">Timer ${x.min} Min starten</button>`:''}</section>`).join('')}</div>
+  <div class="nav"><button id="prev">‹ Zurück</button><span id="pos">1/${st.length}</span><button id="next">Weiter ›</button></div>`;
+  return s;
+}
+function detail(r){
+  head(r.titel,`${r.zeit} Min · ${r.kurz||''}`,true);
+  const p=por(r);
+  let h=note?`<div class="msg">${esc(note)}</div>`:'';
+  if(r.status==='vorschlag')h+=`<button class="big" id="pick">Dieses Rezept nehmen</button>`;
+  h+=`<div class="por"><span>Portionen</span><button class="rnd" id="pm" aria-label="Weniger Portionen">−</button><b>${p}</b><button class="rnd" id="pp" aria-label="Mehr Portionen">+</button></div>`;
+  h+=`<div class="tabs" role="tablist"><button role="tab" aria-selected="${ui.tab==='einkauf'}" data-tab="einkauf">Einkaufen</button><button role="tab" aria-selected="${ui.tab==='kochen'}" data-tab="kochen">Kochen</button></div>`;
+  h+=ui.tab==='einkauf'?shop(r):cook(r);
+  if(r.tipp)h+=`<div class="hint" style="margin-top:18px"><b>Tipp:</b> ${esc(r.tipp)}</div>`;
+  h+=`<p class="src">Quelle: ${/^https:\/\//.test(r.url||'')?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.quelle)}</a>`:esc(r.quelle)}, für dich angepasst.</p>`;
+  h+=`<button class="del" id="del">${r.status==='vorschlag'?'Vorschlag verwerfen':'Rezept löschen'}</button>`;
+  const sc=$('steps')?.scrollLeft;
+  app.innerHTML=h;
+  if(ui.tab==='kochen'){const el=$('steps');if(sc!=null)el.scrollLeft=sc;el.addEventListener('scroll',()=>{const i=Math.round(el.scrollLeft/el.clientWidth);ui.step=i;$('pos').textContent=(i+1)+'/'+(r.schritte||[]).length;$('prev').disabled=i<=0;$('next').disabled=i>=(r.schritte||[]).length-1},{passive:true});$('prev').disabled=ui.step<=0;$('pos').textContent=(ui.step+1)+'/'+(r.schritte||[]).length;$('next').disabled=ui.step>=(r.schritte||[]).length-1;paintTimer()}
+}
+
+/* ---------- Timer & Bildschirm wach ---------- */
+let wake=null;
+async function keepAwake(){try{if(!wake&&navigator.wakeLock)wake=await navigator.wakeLock.request('screen');wake?.addEventListener?.('release',()=>wake=null)}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&ui.tab==='kochen')keepAwake()});
+let actx=null;
+function beep(){try{actx=actx||new AudioContext();for(let i=0;i<6;i++){const o=actx.createOscillator(),g=actx.createGain();o.frequency.value=880;o.connect(g);g.connect(actx.destination);const t=actx.currentTime+i*.5;g.gain.setValueAtTime(.3,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.start(t);o.stop(t+.4)}}catch(e){}}
+function paintTimer(){
+  document.querySelectorAll('[data-tm]').forEach(b=>{
+    const i=+b.dataset.tm;b.className='tm';
+    if(timer&&timer.i===i){const left=Math.max(0,Math.round((timer.end-Date.now())/1000));
+      if(left===0){b.className='tm done';b.textContent='Fertig! Antippen zum Stoppen'}
+      else{b.className='tm run';b.textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,'0')} · antippen zum Stoppen`}}
+    else b.textContent=`Timer ${b.dataset.min} Min starten`;
+  });
+}
+setInterval(()=>{if(!timer)return;if(!timer.rang&&Date.now()>=timer.end){timer.rang=true;beep()}paintTimer()},500);
+
+/* ---------- Bedienung ---------- */
+function ask(t){return new Promise(res=>{const d=$('dlg');$('dlgT').textContent=t;const f=v=>()=>{d.close();res(v)};$('dlgY').onclick=f(true);$('dlgN').onclick=f(false);try{d.showModal()}catch(e){res(true)}})}
+app.addEventListener('click',async ev=>{
+  const r=recipes.find(x=>x.id===route().r);
+  const b=ev.target.closest('button');if(!b||!r)return;
+  if(b.dataset.tab){ui.tab=b.dataset.tab;ui.step=0;if(ui.tab==='kochen')keepAwake();render();window.scrollTo({top:0});return}
+  if(b.dataset.hk){const k=b.dataset.hk,v=!(plan(r).haken||{})[k];save(r.id,{plan:{haken:{[k]:v}}});return}
+  if(b.dataset.dk){save(r.id,{plan:{dabei:{[b.dataset.dk]:true}}});return}
+  if(b.id==='pm'&&por(r)>1)return save(r.id,{plan:{portionen:por(r)-1}});
+  if(b.id==='pp'&&por(r)<12)return save(r.id,{plan:{portionen:por(r)+1}});
+  if(b.id==='pick'){save(r.id,{status:'gespeichert',gewaehlt:new Date().toLocaleDateString('de-DE')});ui.tab='einkauf';window.scrollTo({top:0});return}
+  if(b.id==='reset'){if(await ask('Alle Haken in der Einkaufsliste entfernen?')){const h={};for(const e of r.einkauf||[])h[e.k]=false;save(r.id,{plan:{haken:h}})}return}
+  if(b.id==='del'){if(await ask(r.status==='vorschlag'?'Diesen Vorschlag verwerfen?':'Rezept „'+r.titel+'“ wirklich löschen?')){recipes=recipes.filter(x=>x!==r);location.hash='';render();(local[r.id]=local[r.id]||{}).weg=true;store()}return}
+  if(b.id==='prev'||b.id==='next'){const el=$('steps');const i=Math.max(0,Math.min((r.schritte||[]).length-1,ui.step+(b.id==='next'?1:-1)));el.children[i]?.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});return}
+  if(b.dataset.tm){const i=+b.dataset.tm;try{actx=actx||new AudioContext();actx.resume()}catch(e){}
+    if(timer&&timer.i===i)timer=null;else timer={i,end:Date.now()+b.dataset.min*60000};paintTimer();return}
+});
+addEventListener('keydown',e=>{if(ui.tab!=='kochen'||!$('steps'))return;if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+addEventListener('hashchange',()=>{ui.tab='einkauf';ui.step=0;render();window.scrollTo({top:0})});
+
+/* ---------- Start ---------- */
+render();
+async function load(){
+  try{
+    const res=await fetch('rezepte.json?t='+Date.now(),{cache:'no-store'});
+    const data=await res.json();
+    recipes=(data.rezepte||[]).filter(r=>!(local[r.id]||{}).weg).map(r=>{const l=local[r.id]||{};return{...r,...l,plan:merge(r.plan||{},l.plan||{})}}).sort((a,b)=>String(b.erstellt||'').localeCompare(String(a.erstellt||'')));
+    if(note.startsWith('Die Rezepte'))note='';
+  }catch(e){if(!recipes.length)note='Die Rezepte lassen sich gerade nicht laden. Prüf die Internetverbindung.'}
+  loaded=true;render();
+}
+load();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&!route().r)load()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

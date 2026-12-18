@@ -1,0 +1,855 @@
+{
+ "stand": "2026-12-18",
+ "rezepte": [
+  {
+   "id": "bauerntopf-hack",
+   "basis": 4,
+   "einkauf": [
+    {
+     "a": "Meine Metzgerei",
+     "abt": "Fleisch",
+     "b": 125,
+     "k": "hack",
+     "n": "Hackfleisch gemischt",
+     "p": 4.99,
+     "pk": "500 g",
+     "pm": 500
+    },
+    {
+     "a": "Nur Nur Natur Bio",
+     "abt": "Obst & Gemüse",
+     "b": 200,
+     "k": "kart",
+     "n": "Kartoffeln festkochend",
+     "p": 1.99,
+     "pk": "1,5 kg",
+     "pm": 1500
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 0.75,
+     "g": true,
+     "k": "paprika",
+     "n": "Paprika rot",
+     "p": 0.79,
+     "pk": "1 Stück",
+     "pm": 1
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 40,
+     "k": "zwiebel",
+     "n": "Zwiebeln",
+     "p": 1.39,
+     "pk": "1,5-kg-Netz",
+     "pm": 1500
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 3,
+     "k": "knobl",
+     "n": "Knoblauch",
+     "p": 0.99,
+     "pk": "200 g",
+     "pm": 200
+    },
+    {
+     "a": "Kräutertopf",
+     "abt": "Obst & Gemüse",
+     "b": 0.25,
+     "g": true,
+     "k": "peter",
+     "n": "Petersilie frisch",
+     "p": 0.99,
+     "pk": "1 Topf",
+     "pm": 1
+    },
+    {
+     "a": "King's Crown",
+     "abt": "Konserven & Vorrat",
+     "b": 8,
+     "k": "tmark",
+     "n": "Tomatenmark",
+     "p": 0.89,
+     "pk": "200 g",
+     "pm": 200
+    },
+    {
+     "a": "King's Crown",
+     "abt": "Konserven & Vorrat",
+     "b": 100,
+     "g": true,
+     "k": "tomaten",
+     "n": "Tomaten stückig",
+     "p": 0.65,
+     "pk": "400-g-Dose",
+     "pm": 400
+    },
+    {
+     "a": "Gut Bio, Glas",
+     "b": 1,
+     "g": true,
+     "k": "bruehe",
+     "n": "Gemüsebrühe",
+     "p": 1.29,
+     "pk": "1 Glas",
+     "pm": 1000,
+     "v": true
+    },
+    {
+     "a": "Le Gusto",
+     "b": 1,
+     "k": "ppulver",
+     "n": "Paprikapulver edelsüß",
+     "p": 0.75,
+     "pk": "50 g",
+     "pm": 50,
+     "v": true
+    },
+    {
+     "a": "Bellasan",
+     "b": 1,
+     "k": "oel",
+     "n": "Rapsöl",
+     "p": 1.39,
+     "pk": "500 ml",
+     "pm": 500,
+     "v": true
+    },
+    {
+     "a": "Balsamico oder Rotweinessig",
+     "b": 1,
+     "g": true,
+     "k": "essig",
+     "n": "Essig",
+     "p": 0.79,
+     "pk": "500 ml",
+     "pm": 500,
+     "v": true
+    }
+   ],
+   "erstellt": "2026-12-18T15:40:03",
+   "kurz": "Der Klassiker ohne Tütchen: Hack, Kartoffeln, Paprika, Tomate",
+   "preisStand": "18.12.2026",
+   "quelle": "Gaumenfreundin",
+   "schritte": [
+    {
+     "t": "Schnippeln",
+     "x": "Kartoffeln schälen und in ca. 2 cm große Würfel schneiden. Paprika würfeln, Zwiebel und Knoblauch fein hacken.",
+     "z": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "min": 5,
+     "t": "Hack anbraten",
+     "x": "Öl im großen Topf auf hoher Stufe heiß werden lassen. Hack darin krümelig und richtig braun braten. Nicht zu oft rühren, dann gibt es Röstaromen.",
+     "z": [
+      4,
+      5
+     ]
+    },
+    {
+     "min": 3,
+     "t": "Gemüse dazu",
+     "x": "Zwiebel, Knoblauch und Paprika zum Hack geben und 2 bis 3 Minuten mitbraten."
+    },
+    {
+     "t": "Tomatenmark anrösten",
+     "x": "Tomatenmark einrühren und 1 Minute mitrösten. Dann mit dem Essig ablöschen und kurz verkochen lassen.",
+     "z": [
+      6,
+      7
+     ]
+    },
+    {
+     "min": 30,
+     "t": "Köcheln lassen",
+     "x": "Kartoffeln, Brühe, Tomaten, Paprikapulver und die Hälfte der Petersilie dazugeben. Aufkochen, Deckel drauf und bei kleiner bis mittlerer Hitze köcheln, bis die Kartoffeln weich sind. Ab und zu umrühren.",
+     "z": [
+      0,
+      8,
+      9,
+      11
+     ]
+    },
+    {
+     "t": "Abschmecken",
+     "x": "Mit Salz und Pfeffer abschmecken und die restliche Petersilie drüberstreuen. Guten Appetit!",
+     "z": [
+      12,
+      10
+     ]
+    }
+   ],
+   "standard": 1,
+   "status": "vorschlag",
+   "suche": "Bauerntopf",
+   "tags": [
+    "deftig",
+    "1 Topf"
+   ],
+   "tipp": "Schmeckt aufgewärmt am nächsten Tag noch besser. Stell ruhig 2 Portionen ein, dann hast du morgen auch noch was.",
+   "titel": "Klassischer Bauerntopf mit Hack",
+   "url": "https://www.gaumenfreundin.de/bauerntopf-mit-hackfleisch-und-kartoffeln/",
+   "zeit": 50,
+   "zutaten": [
+    {
+     "e": "g",
+     "m": 800,
+     "n": "Kartoffeln, festkochend"
+    },
+    {
+     "e": "Stück",
+     "m": 3,
+     "n": "Paprika (rot)"
+    },
+    {
+     "e": "",
+     "m": 1,
+     "n": "Zwiebel"
+    },
+    {
+     "e": "",
+     "m": 2,
+     "n": "Knoblauchzehen"
+    },
+    {
+     "e": "EL",
+     "m": 1,
+     "n": "Öl"
+    },
+    {
+     "e": "g",
+     "m": 500,
+     "n": "Hackfleisch (gemischt oder Rind)"
+    },
+    {
+     "e": "EL",
+     "m": 2,
+     "n": "Tomatenmark"
+    },
+    {
+     "e": "EL",
+     "m": 2,
+     "n": "Essig (Rotwein- oder Balsamico)"
+    },
+    {
+     "e": "ml",
+     "m": 400,
+     "n": "Gemüsebrühe"
+    },
+    {
+     "e": "g",
+     "m": 400,
+     "n": "Stückige Tomaten"
+    },
+    {
+     "e": "EL",
+     "m": 3,
+     "n": "Petersilie, gehackt"
+    },
+    {
+     "e": "EL",
+     "m": 2,
+     "n": "Paprikapulver edelsüß"
+    },
+    {
+     "e": "nach Geschmack",
+     "m": null,
+     "n": "Salz und Pfeffer"
+    }
+   ]
+  },
+  {
+   "id": "thueringer-bauerntopf",
+   "basis": 4,
+   "einkauf": [
+    {
+     "a": "Meine Metzgerei",
+     "abt": "Fleisch & Wurst",
+     "b": 125,
+     "k": "hack",
+     "n": "Hackfleisch gemischt",
+     "p": 4.99,
+     "pk": "500 g",
+     "pm": 500
+    },
+    {
+     "a": "Wursttheke",
+     "abt": "Fleisch & Wurst",
+     "b": 56,
+     "g": true,
+     "k": "kaba",
+     "n": "Kabanossi",
+     "p": 1.99,
+     "pk": "ca. 200 g",
+     "pm": 200
+    },
+    {
+     "a": "Nur Nur Natur Bio",
+     "abt": "Obst & Gemüse",
+     "b": 150,
+     "k": "kart",
+     "n": "Kartoffeln festkochend",
+     "p": 1.99,
+     "pk": "1,5 kg",
+     "pm": 1500
+    },
+    {
+     "a": "Nur Nur Natur Bio",
+     "abt": "Obst & Gemüse",
+     "b": 50,
+     "k": "moehre",
+     "n": "Karotten",
+     "p": 1.11,
+     "pk": "1 kg",
+     "pm": 1000
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 40,
+     "k": "zwiebel",
+     "n": "Zwiebeln",
+     "p": 1.39,
+     "pk": "1,5-kg-Netz",
+     "pm": 1500
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 0.25,
+     "g": true,
+     "k": "lauch",
+     "n": "Lauch",
+     "p": 0.79,
+     "pk": "1 Stange",
+     "pm": 1
+    },
+    {
+     "a": "Bund oder Topf",
+     "abt": "Obst & Gemüse",
+     "b": 0.125,
+     "g": true,
+     "k": "schnitt",
+     "n": "Schnittlauch frisch",
+     "p": 0.99,
+     "pk": "1 Bund",
+     "pm": 1
+    },
+    {
+     "a": "King's Crown",
+     "abt": "Konserven & Vorrat",
+     "b": 125,
+     "k": "kraut",
+     "n": "Weinsauerkraut",
+     "p": 0.89,
+     "pk": "500 g",
+     "pm": 500
+    },
+    {
+     "a": "King's Crown",
+     "abt": "Konserven & Vorrat",
+     "b": 4,
+     "k": "tmark",
+     "n": "Tomatenmark",
+     "p": 0.89,
+     "pk": "200 g",
+     "pm": 200
+    },
+    {
+     "a": "Milsani",
+     "abt": "Kühlregal",
+     "b": 50,
+     "k": "schmand",
+     "n": "Schmand",
+     "p": 0.79,
+     "pk": "200 g",
+     "pm": 200
+    },
+    {
+     "a": "Backwaren",
+     "abt": "Brot",
+     "b": 75,
+     "g": true,
+     "k": "brot",
+     "n": "Krustenbrot",
+     "p": 1.49,
+     "pk": "500 g",
+     "pm": 500
+    },
+    {
+     "a": "Gut Bio, Glas",
+     "b": 1,
+     "g": true,
+     "k": "bruehe",
+     "n": "Gemüsebrühe",
+     "p": 1.29,
+     "pk": "1 Glas",
+     "pm": 1000,
+     "v": true
+    },
+    {
+     "a": "Milsani",
+     "b": 10,
+     "g": true,
+     "k": "butter",
+     "n": "Butter",
+     "p": 1.99,
+     "pk": "250 g",
+     "pm": 250,
+     "v": true
+    },
+    {
+     "a": "Tube oder Glas",
+     "b": 0.01,
+     "g": true,
+     "k": "senf",
+     "n": "Senf mittelscharf",
+     "p": 0.45,
+     "pk": "1 Stück",
+     "pm": 1,
+     "v": true
+    },
+    {
+     "a": "Le Gusto",
+     "b": 0.1,
+     "k": "lorbeer",
+     "n": "Lorbeerblätter",
+     "p": 0.99,
+     "pk": "6 g",
+     "pm": 6,
+     "v": true
+    },
+    {
+     "a": "Le Gusto",
+     "b": 1,
+     "k": "ppulver",
+     "n": "Paprikapulver edelsüß",
+     "p": 0.75,
+     "pk": "50 g",
+     "pm": 50,
+     "v": true
+    },
+    {
+     "a": "Bellasan",
+     "b": 1,
+     "k": "oel",
+     "n": "Rapsöl",
+     "p": 1.39,
+     "pk": "500 ml",
+     "pm": 500,
+     "v": true
+    }
+   ],
+   "erstellt": "2026-12-18T15:40:02",
+   "kurz": "Mit Kabanossi, Sauerkraut, Senf-Schmand und Schnittlauchbrot",
+   "preisStand": "18.12.2026",
+   "quelle": "LECKER",
+   "schritte": [
+    {
+     "t": "Schnippeln",
+     "x": "Kartoffeln und Möhren schälen und in Stücke schneiden. Zwiebeln würfeln, Lauch in Ringe und Kabanossi in Scheiben schneiden.",
+     "z": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "min": 3,
+     "t": "Wurst anbraten",
+     "x": "Öl im großen Topf auf hoher Stufe erhitzen. Kabanossi darin knusprig braten, dann herausnehmen und beiseitestellen.",
+     "z": [
+      5,
+      4
+     ]
+    },
+    {
+     "min": 5,
+     "t": "Hack anbraten",
+     "x": "Im Bratfett das Hack grob krümelig und braun anbraten.",
+     "z": [
+      6
+     ]
+    },
+    {
+     "t": "Gemüse und Kraut",
+     "x": "Kartoffeln, Möhren, Zwiebeln und Lauch 2 bis 3 Minuten mitbraten. Sauerkraut kurz mitbraten, Tomatenmark einrühren und kurz anrösten. Mit Salz, Pfeffer, Paprikapulver und Lorbeer würzen.",
+     "z": [
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "min": 20,
+     "t": "Köcheln lassen",
+     "x": "Kabanossi zurück in den Topf geben, Brühe angießen und aufkochen. Deckel drauf und bei mittlerer Hitze köcheln, bis die Kartoffeln weich sind.",
+     "z": [
+      11
+     ]
+    },
+    {
+     "t": "Senf-Schmand und Brot",
+     "x": "Währenddessen Schmand mit Senf verrühren. Schnittlauch in feine Röllchen schneiden. Brot mit Butter bestreichen und mit Schnittlauch bestreuen.",
+     "z": [
+      12,
+      13,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "t": "Anrichten",
+     "x": "Lorbeer herausfischen, kräftig mit Salz und Pfeffer abschmecken. Mit einem Klecks Senf-Schmand servieren, das Brot dazu.",
+     "z": [
+      17
+     ]
+    }
+   ],
+   "standard": 1,
+   "status": "vorschlag",
+   "suche": "Bauerntopf",
+   "tags": [
+    "herzhaft",
+    "mit Brot"
+   ],
+   "tipp": "Im Original kommt Mett rein, das gibt es bei Aldi Süd selten. Mit gemischtem Hack geht es genauso gut: einfach kräftig pfeffern.",
+   "titel": "Thüringer Bauerntopf mit Sauerkraut",
+   "url": "https://www.lecker.de/thueringer-bauerntopf-mit-sauerkraut-130885.html",
+   "zeit": 50,
+   "zutaten": [
+    {
+     "e": "g",
+     "m": 600,
+     "n": "Kartoffeln, festkochend"
+    },
+    {
+     "e": "",
+     "m": 2,
+     "n": "Möhren"
+    },
+    {
+     "e": "",
+     "m": 2,
+     "n": "Zwiebeln"
+    },
+    {
+     "e": "Stange",
+     "m": 1,
+     "n": "Lauch"
+    },
+    {
+     "e": "g",
+     "m": 225,
+     "n": "Kabanossi"
+    },
+    {
+     "e": "EL",
+     "m": 2,
+     "n": "Öl"
+    },
+    {
+     "e": "g",
+     "m": 500,
+     "n": "Hackfleisch gemischt (statt Mett)"
+    },
+    {
+     "e": "g",
+     "m": 500,
+     "n": "Sauerkraut"
+    },
+    {
+     "e": "EL",
+     "m": 1,
+     "n": "Tomatenmark"
+    },
+    {
+     "e": "TL",
+     "m": 1,
+     "n": "Paprikapulver edelsüß"
+    },
+    {
+     "e": "",
+     "m": 2,
+     "n": "Lorbeerblätter"
+    },
+    {
+     "e": "ml",
+     "m": 1200,
+     "n": "Gemüsebrühe"
+    },
+    {
+     "e": "g",
+     "m": 200,
+     "n": "Schmand"
+    },
+    {
+     "e": "TL",
+     "m": 2,
+     "n": "Senf"
+    },
+    {
+     "e": "Bund",
+     "m": 0.5,
+     "n": "Schnittlauch"
+    },
+    {
+     "e": "Scheiben",
+     "m": 6,
+     "n": "Krustenbrot"
+    },
+    {
+     "e": "EL",
+     "m": 3,
+     "n": "Butter"
+    },
+    {
+     "e": "nach Geschmack",
+     "m": null,
+     "n": "Salz und Pfeffer"
+    }
+   ]
+  },
+  {
+   "id": "veganer-bauerntopf",
+   "basis": 4,
+   "einkauf": [
+    {
+     "a": "Nur Nur Natur Bio",
+     "abt": "Obst & Gemüse",
+     "b": 125,
+     "k": "kart",
+     "n": "Kartoffeln festkochend",
+     "p": 1.99,
+     "pk": "1,5 kg",
+     "pm": 1500
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 0.5,
+     "g": true,
+     "k": "paprika",
+     "n": "Paprika",
+     "p": 0.79,
+     "pk": "1 Stück",
+     "pm": 1
+    },
+    {
+     "a": "Nur Nur Natur Bio",
+     "abt": "Obst & Gemüse",
+     "b": 75,
+     "k": "moehre",
+     "n": "Karotten",
+     "p": 1.11,
+     "pk": "1 kg",
+     "pm": 1000
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 0.25,
+     "g": true,
+     "k": "lauch",
+     "n": "Lauch",
+     "p": 0.79,
+     "pk": "1 Stange",
+     "pm": 1
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 40,
+     "k": "zwiebel",
+     "n": "Zwiebeln",
+     "p": 1.39,
+     "pk": "1,5-kg-Netz",
+     "pm": 1500
+    },
+    {
+     "a": "Natur Lieblinge",
+     "abt": "Obst & Gemüse",
+     "b": 3,
+     "k": "knobl",
+     "n": "Knoblauch",
+     "p": 0.99,
+     "pk": "200 g",
+     "pm": 200
+    },
+    {
+     "a": "Kräutertopf",
+     "abt": "Obst & Gemüse",
+     "b": 0.125,
+     "g": true,
+     "k": "peter",
+     "n": "Petersilie frisch",
+     "p": 0.99,
+     "pk": "1 Topf",
+     "pm": 1
+    },
+    {
+     "a": "Gut Bio, Glas",
+     "b": 1,
+     "g": true,
+     "k": "bruehe",
+     "n": "Gemüsebrühe",
+     "p": 1.29,
+     "pk": "1 Glas",
+     "pm": 1000,
+     "v": true
+    },
+    {
+     "a": "Le Gusto",
+     "b": 1,
+     "k": "ppulver",
+     "n": "Paprikapulver edelsüß",
+     "p": 0.75,
+     "pk": "50 g",
+     "pm": 50,
+     "v": true
+    },
+    {
+     "a": "Gut Bio",
+     "b": 1,
+     "g": true,
+     "k": "oel",
+     "n": "Olivenöl",
+     "p": 3.99,
+     "pk": "500 ml",
+     "pm": 500,
+     "v": true
+    }
+   ],
+   "erstellt": "2026-12-18T15:40:01",
+   "kurz": "Vegan, mit Lauch, Möhren und Paprika, am günstigsten",
+   "preisStand": "18.12.2026",
+   "quelle": "ALDI SÜD Rezepte",
+   "schritte": [
+    {
+     "t": "Schnippeln",
+     "x": "Kartoffeln und Möhren schälen und in ca. 1,5 cm große Würfel schneiden. Paprika würfeln, Lauch in Ringe schneiden, Zwiebeln und Knoblauch fein hacken.",
+     "z": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "min": 3,
+     "t": "Anschwitzen",
+     "x": "Öl im großen Topf bei mittlerer Hitze erhitzen. Zwiebeln, Knoblauch und Lauch darin glasig dünsten.",
+     "z": [
+      6
+     ]
+    },
+    {
+     "t": "Gemüse dazu",
+     "x": "Kartoffeln, Möhren und Paprika dazugeben, 2 Minuten mitbraten und mit Paprikapulver bestäuben.",
+     "z": [
+      9
+     ]
+    },
+    {
+     "min": 25,
+     "t": "Köcheln lassen",
+     "x": "Brühe angießen und aufkochen. Deckel drauf und bei mittlerer Hitze köcheln, bis die Kartoffeln weich sind.",
+     "z": [
+      7
+     ]
+    },
+    {
+     "t": "Abschmecken",
+     "x": "Petersilie hacken. Eintopf mit Salz und Pfeffer abschmecken und die Petersilie drüberstreuen.",
+     "z": [
+      8,
+      10
+     ]
+    }
+   ],
+   "standard": 1,
+   "status": "vorschlag",
+   "suche": "Bauerntopf",
+   "tags": [
+    "vegan",
+    "günstig"
+   ],
+   "tipp": "Soll es mehr sättigen? 200 g veganes Hack (My Vay, ca. 1,69 €) in Schritt 2 mitbraten.",
+   "titel": "Leichter Gemüse-Bauerntopf",
+   "url": "https://www.aldi-sued.de/rezepte/ernaehrungsweise/vegane-rezepte/rdp-veganer-bauerntopf",
+   "zeit": 45,
+   "zutaten": [
+    {
+     "e": "g",
+     "m": 500,
+     "n": "Kartoffeln, festkochend"
+    },
+    {
+     "e": "Stück",
+     "m": 2,
+     "n": "Paprika (rot und gelb)"
+    },
+    {
+     "e": "",
+     "m": 3,
+     "n": "Möhren"
+    },
+    {
+     "e": "Stange",
+     "m": 1,
+     "n": "Lauch"
+    },
+    {
+     "e": "",
+     "m": 2,
+     "n": "Zwiebeln"
+    },
+    {
+     "e": "",
+     "m": 2,
+     "n": "Knoblauchzehen"
+    },
+    {
+     "e": "EL",
+     "m": 1,
+     "n": "Olivenöl"
+    },
+    {
+     "e": "ml",
+     "m": 1000,
+     "n": "Gemüsebrühe"
+    },
+    {
+     "e": "Topf",
+     "m": 0.5,
+     "n": "Petersilie"
+    },
+    {
+     "e": "TL",
+     "m": 1,
+     "n": "Paprikapulver edelsüß"
+    },
+    {
+     "e": "nach Geschmack",
+     "m": null,
+     "n": "Salz und Pfeffer"
+    }
+   ]
+  }
+ ]
+}
