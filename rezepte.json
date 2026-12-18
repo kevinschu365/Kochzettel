@@ -188,14 +188,14 @@
      ]
     }
    ],
-   "standard": 1,
+   "standard": 4,
    "status": "vorschlag",
    "suche": "Bauerntopf",
    "tags": [
     "deftig",
     "1 Topf"
    ],
-   "tipp": "Schmeckt aufgewärmt am nächsten Tag noch besser. Stell ruhig 2 Portionen ein, dann hast du morgen auch noch was.",
+   "tipp": "Ausgelegt auf eine ganze 500-g-Packung Hack, das ergibt 4 Portionen. Was übrig bleibt, hält im Kühlschrank 2 bis 3 Tage oder lässt sich portionsweise einfrieren. Aufgewärmt schmeckt es sogar noch besser.",
    "titel": "Klassischer Bauerntopf mit Hack",
    "url": "https://www.gaumenfreundin.de/bauerntopf-mit-hackfleisch-und-kartoffeln/",
    "zeit": 50,
@@ -265,7 +265,8 @@
      "m": null,
      "n": "Salz und Pfeffer"
     }
-   ]
+   ],
+   "auslegung": "1 Packung Hackfleisch (500 g)"
   },
   {
    "id": "thueringer-bauerntopf",
@@ -519,14 +520,14 @@
      ]
     }
    ],
-   "standard": 1,
+   "standard": 4,
    "status": "vorschlag",
    "suche": "Bauerntopf",
    "tags": [
     "herzhaft",
     "mit Brot"
    ],
-   "tipp": "Im Original kommt Mett rein, das gibt es bei Aldi Süd selten. Mit gemischtem Hack geht es genauso gut: einfach kräftig pfeffern.",
+   "tipp": "Ausgelegt auf eine ganze 500-g-Packung Hack, das ergibt 4 Portionen. Im Original kommt Mett rein, das gibt es bei Aldi Süd selten. Mit gemischtem Hack geht es genauso gut, einfach kräftig pfeffern. Reste halten 2 bis 3 Tage im Kühlschrank.",
    "titel": "Thüringer Bauerntopf mit Sauerkraut",
    "url": "https://www.lecker.de/thueringer-bauerntopf-mit-sauerkraut-130885.html",
    "zeit": 50,
@@ -621,7 +622,8 @@
      "m": null,
      "n": "Salz und Pfeffer"
     }
-   ]
+   ],
+   "auslegung": "1 Packung Hackfleisch (500 g)"
   },
   {
    "id": "veganer-bauerntopf",

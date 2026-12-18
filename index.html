@@ -86,6 +86,7 @@ h2{font-size:26px;line-height:1.15;margin:26px 0 12px;font-weight:700}
 .nav button{min-height:62px;border-radius:18px;background:var(--card);border:2px solid var(--line);font-weight:700;font-size:20px}
 .nav button:disabled{opacity:.35}
 .nav span{color:var(--soft);font-weight:500}
+.aus{margin:6px 8px 0;font-size:16px;color:var(--soft)}.lnk{color:var(--red2);text-decoration:underline;min-height:44px;padding:0 4px}
 .src{font-size:15px;color:var(--soft);margin-top:24px}
 .del{color:var(--soft);font-size:16px;text-decoration:underline;min-height:44px;margin-top:8px}
 .msg{background:var(--card);border-radius:16px;padding:14px 16px;font-size:16px;color:var(--soft);margin-bottom:14px}
@@ -186,6 +187,7 @@ function detail(r){
   let h=note?`<div class="msg">${esc(note)}</div>`:'';
   if(r.status==='vorschlag')h+=`<button class="big" id="pick">Dieses Rezept nehmen</button>`;
   h+=`<div class="por"><span>Portionen</span><button class="rnd" id="pm" aria-label="Weniger Portionen">−</button><b>${p}</b><button class="rnd" id="pp" aria-label="Mehr Portionen">+</button></div>`;
+  if(r.auslegung)h+=p===r.standard?`<p class="aus">Passt genau zu: ${esc(r.auslegung)}</p>`:`<p class="aus">Ausgelegt auf ${esc(r.auslegung)} = ${r.standard} Portionen. <button class="lnk" id="std">Zurückstellen</button></p>`;
   h+=`<div class="tabs" role="tablist"><button role="tab" aria-selected="${ui.tab==='einkauf'}" data-tab="einkauf">Einkaufen</button><button role="tab" aria-selected="${ui.tab==='kochen'}" data-tab="kochen">Kochen</button></div>`;
   h+=ui.tab==='einkauf'?shop(r):cook(r);
   if(r.tipp)h+=`<div class="hint" style="margin-top:18px"><b>Tipp:</b> ${esc(r.tipp)}</div>`;
@@ -221,6 +223,7 @@ app.addEventListener('click',async ev=>{
   if(b.dataset.tab){ui.tab=b.dataset.tab;ui.step=0;if(ui.tab==='kochen')keepAwake();render();window.scrollTo({top:0});return}
   if(b.dataset.hk){const k=b.dataset.hk,v=!(plan(r).haken||{})[k];save(r.id,{plan:{haken:{[k]:v}}});return}
   if(b.dataset.dk){save(r.id,{plan:{dabei:{[b.dataset.dk]:true}}});return}
+  if(b.id==='std')return save(r.id,{plan:{portionen:r.standard}});
   if(b.id==='pm'&&por(r)>1)return save(r.id,{plan:{portionen:por(r)-1}});
   if(b.id==='pp'&&por(r)<12)return save(r.id,{plan:{portionen:por(r)+1}});
   if(b.id==='pick'){save(r.id,{status:'gespeichert',gewaehlt:new Date().toLocaleDateString('de-DE')});ui.tab='einkauf';window.scrollTo({top:0});return}
