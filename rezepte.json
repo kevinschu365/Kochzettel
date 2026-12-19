@@ -1,456 +1,554 @@
 {
- "stand": "2026-12-19",
- "rezepte": [
-  {
-   "id": "raeubertopf-gewuerzgurken",
-   "titel": "Räubertopf mit Gewürzgurken",
-   "kurz": "Richtig scharf, mit Hack, Kartoffeln, Paprika und sauren Gurken",
-   "suche": "Räubertopf",
-   "status": "gewaehlt",
-   "erstellt": "2026-12-19T13:30:00",
-   "quelle": "eat.de",
-   "url": "https://eat.de/rezept/raeubertopf-mit-hackfleisch/",
-   "zeit": 45,
-   "tags": [
-    "scharf",
-    "1 Topf"
-   ],
-   "basis": 4,
-   "standard": 4,
-   "auslegung": "1 Packung Hackfleisch (500 g)",
-   "preisStand": "19.12.2026",
-   "angebotStand": "Prospekte von Aldi Süd und Wasgau, gültig 14. bis 19.12.2026",
-   "zutaten": [
+  "stand": "2026-12-19",
+  "rezepte": [
     {
-     "m": 1,
-     "e": "",
-     "n": "Zwiebel, rot oder gelb"
-    },
-    {
-     "m": 2,
-     "e": "",
-     "n": "Knoblauchzehen"
-    },
-    {
-     "m": 800,
-     "e": "g",
-     "n": "Kartoffeln, festkochend"
-    },
-    {
-     "m": 2,
-     "e": "Stück",
-     "n": "Paprika, gelb oder rot"
-    },
-    {
-     "m": 100,
-     "e": "g",
-     "n": "Saure Gurken aus dem Glas"
-    },
-    {
-     "m": 2,
-     "e": "EL",
-     "n": "Öl"
-    },
-    {
-     "m": 500,
-     "e": "g",
-     "n": "Rinderhackfleisch"
-    },
-    {
-     "m": 1,
-     "e": "TL",
-     "n": "Paprikapulver edelsüß"
-    },
-    {
-     "m": 1,
-     "e": "TL",
-     "n": "Cayennepfeffer"
-    },
-    {
-     "m": 4,
-     "e": "EL",
-     "n": "Tomatenmark"
-    },
-    {
-     "m": 800,
-     "e": "ml",
-     "n": "Rinderbrühe"
-    },
-    {
-     "m": null,
-     "e": "nach Geschmack",
-     "n": "Salz und Pfeffer"
+      "id": "raeubertopf-gewuerzgurken",
+      "titel": "Räubertopf mit Gewürzgurken",
+      "kurz": "Richtig scharf, mit Hack, Kartoffeln, Paprika und sauren Gurken",
+      "suche": "Räubertopf",
+      "status": "gewaehlt",
+      "erstellt": "2026-12-19T13:30:00",
+      "quelle": "eat.de",
+      "url": "https://eat.de/rezept/raeubertopf-mit-hackfleisch/",
+      "zeit": 45,
+      "tags": [
+        "scharf",
+        "1 Topf"
+      ],
+      "basis": 4,
+      "standard": 4,
+      "auslegung": "1 Packung Hackfleisch (500 g)",
+      "preisStand": "19.12.2026",
+      "angebotStand": "Prospekte von Aldi Süd und Wasgau, gültig 14. bis 19.12.2026",
+      "zutaten": [
+        {
+          "m": 1,
+          "e": "",
+          "n": "Zwiebel, rot oder gelb"
+        },
+        {
+          "m": 2,
+          "e": "",
+          "n": "Knoblauchzehen"
+        },
+        {
+          "m": 800,
+          "e": "g",
+          "n": "Kartoffeln, festkochend"
+        },
+        {
+          "m": 2,
+          "e": "Stück",
+          "n": "Paprika, gelb oder rot"
+        },
+        {
+          "m": 100,
+          "e": "g",
+          "n": "Saure Gurken aus dem Glas"
+        },
+        {
+          "m": 2,
+          "e": "EL",
+          "n": "Öl"
+        },
+        {
+          "m": 500,
+          "e": "g",
+          "n": "Rinderhackfleisch"
+        },
+        {
+          "m": 1,
+          "e": "TL",
+          "n": "Paprikapulver edelsüß"
+        },
+        {
+          "m": 1,
+          "e": "TL",
+          "n": "Cayennepfeffer"
+        },
+        {
+          "m": 4,
+          "e": "EL",
+          "n": "Tomatenmark"
+        },
+        {
+          "m": 800,
+          "e": "ml",
+          "n": "Rinderbrühe"
+        },
+        {
+          "m": null,
+          "e": "nach Geschmack",
+          "n": "Salz und Pfeffer"
+        }
+      ],
+      "einkauf": [
+        {
+          "k": "hack",
+          "abt": "Fleisch",
+          "n": "Rinderhackfleisch",
+          "b": 125,
+          "a": "Meine Metzgerei",
+          "pk": "500 g",
+          "pm": 500,
+          "p": 5.79,
+          "laeden": {
+            "aldi": {
+              "a": "Meine Metzgerei",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 5.79
+            },
+            "wasgau": {
+              "a": "Metzgertheke oder Kühlregal",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 6.49,
+              "ca": true
+            }
+          }
+        },
+        {
+          "k": "kart",
+          "abt": "Obst & Gemüse",
+          "n": "Kartoffeln festkochend",
+          "b": 200,
+          "a": "Nur Nur Natur Bio",
+          "pk": "1,5 kg",
+          "pm": 1500,
+          "p": 1.69,
+          "laeden": {
+            "aldi": {
+              "a": "Nur Nur Natur Bio",
+              "pk": "1,5 kg",
+              "pm": 1500,
+              "p": 1.99,
+              "angebot": {
+                "p": 1.69,
+                "von": "2026-12-14",
+                "bis": "2026-12-19"
+              }
+            },
+            "wasgau": {
+              "n": "Speisekartoffeln, festkochend",
+              "pk": "2-kg-Beutel",
+              "pm": 2000,
+              "p": null,
+              "angebot": {
+                "p": 2.99,
+                "von": "2026-12-14",
+                "bis": "2026-12-19"
+              }
+            }
+          }
+        },
+        {
+          "k": "paprika",
+          "abt": "Obst & Gemüse",
+          "n": "Paprika gelb oder rot",
+          "b": 0.5,
+          "a": "",
+          "pk": "1 Stück",
+          "pm": 1,
+          "p": 0.79,
+          "laeden": {
+            "aldi": {
+              "pk": "1 Stück",
+              "pm": 1,
+              "p": 0.79,
+              "ca": true
+            },
+            "wasgau": {
+              "pk": "1 Stück",
+              "pm": 1,
+              "p": 1.29,
+              "ca": true
+            }
+          },
+          "g": true
+        },
+        {
+          "k": "zwiebel",
+          "abt": "Obst & Gemüse",
+          "n": "Zwiebeln",
+          "b": 25,
+          "a": "",
+          "pk": "1,5-kg-Netz",
+          "pm": 1500,
+          "p": 1.39,
+          "laeden": {
+            "aldi": {
+              "pk": "1,5-kg-Netz",
+              "pm": 1500,
+              "p": null,
+              "angebot": {
+                "p": 1.39,
+                "von": "2026-12-14",
+                "bis": "2026-12-19"
+              }
+            },
+            "wasgau": {
+              "n": "Bio-Zwiebeln",
+              "pk": "1-kg-Beutel",
+              "pm": 1000,
+              "p": null,
+              "angebot": {
+                "p": 1.99,
+                "von": "2026-12-14",
+                "bis": "2026-12-19"
+              }
+            }
+          }
+        },
+        {
+          "k": "knobl",
+          "abt": "Obst & Gemüse",
+          "n": "Knoblauch",
+          "b": 2,
+          "a": "",
+          "pk": "200 g",
+          "pm": 200,
+          "p": 0.99,
+          "laeden": {
+            "aldi": {
+              "pk": "200 g",
+              "pm": 200,
+              "p": 0.99,
+              "ca": true
+            },
+            "wasgau": {
+              "pk": "1 Knolle",
+              "pm": 50,
+              "p": 0.99,
+              "ca": true
+            }
+          },
+          "g": true
+        },
+        {
+          "k": "gurken",
+          "abt": "Konserven & Vorrat",
+          "n": "Saure Gurken",
+          "b": 25,
+          "a": "King's Crown, Sorte Kräuter oder Chili",
+          "pk": "300 g Abtropfgewicht",
+          "pm": 300,
+          "p": 1.89,
+          "laeden": {
+            "aldi": {
+              "n": "Genießerfässchen Gurken",
+              "a": "King's Crown, Sorte Kräuter oder Chili",
+              "pk": "300 g Abtropfgewicht",
+              "pm": 300,
+              "p": 1.89
+            },
+            "wasgau": {
+              "n": "Gewürzgurken",
+              "a": "Maidlhof",
+              "pk": "720-ml-Glas",
+              "pm": 360,
+              "p": 2.49,
+              "angebot": {
+                "p": 1.79,
+                "von": "2026-12-14",
+                "bis": "2026-12-19"
+              }
+            }
+          }
+        },
+        {
+          "k": "tmark",
+          "abt": "Konserven & Vorrat",
+          "n": "Tomatenmark",
+          "b": 20,
+          "a": "King's Crown",
+          "pk": "200 g",
+          "pm": 200,
+          "p": 0.89,
+          "laeden": {
+            "aldi": {
+              "a": "King's Crown",
+              "pk": "200 g",
+              "pm": 200,
+              "p": 0.89
+            },
+            "wasgau": {
+              "a": "Mutti",
+              "pk": "Tube, 130 g",
+              "pm": 130,
+              "p": null,
+              "angebot": {
+                "p": 1.29,
+                "von": "2026-12-14",
+                "bis": "2026-12-19"
+              }
+            }
+          }
+        },
+        {
+          "k": "cayenne",
+          "abt": "Gewürze & Brühe",
+          "n": "Cayennepfeffer",
+          "b": 0.5,
+          "a": "online bei Aldi nicht gefunden, im Markt schauen",
+          "pk": "1 Dose",
+          "pm": 30,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "a": "online bei Aldi nicht gefunden, im Markt schauen",
+              "pk": "1 Dose",
+              "pm": 30,
+              "p": null
+            },
+            "wasgau": {
+              "pk": "1 Dose",
+              "pm": 30,
+              "p": 1.99,
+              "ca": true
+            }
+          }
+        },
+        {
+          "k": "ppulver",
+          "abt": "Gewürze & Brühe",
+          "n": "Paprikapulver edelsüß",
+          "b": 0.75,
+          "a": "Le Gusto",
+          "pk": "50 g",
+          "pm": 50,
+          "p": 0.75,
+          "laeden": {
+            "aldi": {
+              "a": "Le Gusto",
+              "pk": "50 g",
+              "pm": 50,
+              "p": 0.75
+            },
+            "wasgau": {
+              "pk": "1 Dose",
+              "pm": 50,
+              "p": 1.49,
+              "ca": true
+            }
+          }
+        },
+        {
+          "k": "bruehe",
+          "abt": "Gewürze & Brühe",
+          "n": "Rinderbrühe",
+          "b": 4,
+          "a": "Le Gusto",
+          "pk": "Glas, 126 g",
+          "pm": 126,
+          "p": 0.99,
+          "laeden": {
+            "aldi": {
+              "a": "Le Gusto",
+              "pk": "Glas, 126 g",
+              "pm": 126,
+              "p": 0.99
+            },
+            "wasgau": {
+              "pk": "1 Glas",
+              "pm": 100,
+              "p": 1.99,
+              "ca": true
+            }
+          }
+        },
+        {
+          "k": "oel",
+          "n": "Öl",
+          "b": 7,
+          "a": "Bellasan",
+          "pk": "500 ml",
+          "pm": 500,
+          "p": 1.39,
+          "laeden": {
+            "aldi": {
+              "n": "Rapsöl",
+              "a": "Bellasan",
+              "pk": "500 ml",
+              "pm": 500,
+              "p": 1.39,
+              "ca": true
+            },
+            "wasgau": {
+              "n": "Rapsöl",
+              "pk": "750 ml",
+              "pm": 750,
+              "p": null
+            }
+          },
+          "g": true,
+          "v": true
+        }
+      ],
+      "schritte": [
+        {
+          "t": "Schnippeln",
+          "x": "Kartoffeln schälen und in etwa 2 cm große Würfel schneiden, dann werden sie gleichmäßig gar. Paprika putzen und würfeln. Gurken klein schneiden. Zwiebel und Knoblauch fein hacken.",
+          "z": [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          "d": [
+            {
+              "t": "Kartoffeln: 2-cm-Würfel",
+              "x": "Schälen und längs halbieren. Jede Hälfte mit der flachen Seite aufs Brett legen, längs in etwa 2 cm breite Streifen schneiden, dann quer in Würfel. Etwa so groß wie ein Spielwürfel oder etwas größer. Wichtig ist, dass alle ungefähr gleich groß sind."
+            },
+            {
+              "t": "Paprika: 2-cm-Stücke",
+              "x": "Halbieren, Stiel, Kerne und die hellen Wände herausnehmen, kurz waschen. Jede Hälfte längs in etwa 2 cm breite Streifen schneiden, dann quer in Stücke."
+            },
+            {
+              "t": "Gurken: kleine Stücke, knapp 1 cm",
+              "x": "Abtropfen lassen. Jede Gurke längs vierteln, also erst halbieren und jede Hälfte noch einmal längs teilen. Dann alles quer in knapp 1 cm kleine Stücke schneiden. Keine langen Streifen, so hast du auf jedem Löffel etwas davon."
+            },
+            {
+              "t": "Zwiebel: feine Würfel",
+              "x": "Schälen und durch die Wurzel halbieren. Hälfte flach hinlegen, längs mehrmals einschneiden, aber nicht bis zur Wurzel, dann hält sie zusammen. Nun quer schneiden, so fallen kleine Würfel ab. Ungleichmäßig ist nicht schlimm."
+            },
+            {
+              "t": "Knoblauch: ganz fein",
+              "x": "Zehe mit der flachen Messerseite andrücken, dann geht die Schale leicht ab. Erst in Scheiben schneiden, dann fein hacken."
+            },
+            {
+              "t": "Chilis statt Cayennepfeffer",
+              "x": "1 bis 2 frische Chilis längs aufschneiden. Für weniger Schärfe Kerne und helle Wände herauskratzen. Dann in feine Ringe oder Stückchen schneiden. Danach Hände gut waschen und nicht in die Augen fassen."
+            }
+          ]
+        },
+        {
+          "t": "Hack anbraten",
+          "min": 6,
+          "x": "Öl in einem großen Topf stark erhitzen. Hack hineingeben und krümelig braun braten. Am Anfang kurz in Ruhe lassen, dann bekommt es mehr Geschmack.",
+          "z": [
+            5,
+            6
+          ],
+          "d": [
+            {
+              "t": "Wann ist der Topf heiß genug?",
+              "x": "Öl auf hoher Stufe etwa 2 Minuten erhitzen. Es ist so weit, wenn es dünnflüssig wird und ein Krümel Hack sofort zischt. Raucht das Öl, kurz vom Herd ziehen."
+            },
+            {
+              "t": "So wird das Hack krümelig",
+              "x": "Hack grob zerpflücken und im Topf verteilen. Etwa 2 Minuten nicht rühren, bis die Unterseite braun ist. Dann mit dem Kochlöffel wenden und in kleine Krümel zerdrücken."
+            },
+            {
+              "t": "Wann ist es fertig?",
+              "x": "Wenn nichts mehr rosa ist und viele Stellen braun sind. Sammelt sich Flüssigkeit im Topf, einfach weiterbraten, bis sie verdampft ist. Brauner Belag am Boden ist gut und gibt Geschmack, schwarz darf er nicht werden."
+            }
+          ]
+        },
+        {
+          "t": "Scharf würzen",
+          "x": "Hitze etwas herunterdrehen. Paprikapulver, Cayennepfeffer und etwas Pfeffer unter das Hack rühren. 1 TL Cayennepfeffer ist schon richtig scharf. Magst du es milder, nimm erst einen halben. Mehr geht später immer noch.",
+          "z": [
+            7,
+            8
+          ],
+          "d": [
+            {
+              "t": "Warum die Hitze herunter?",
+              "x": "Auf mittlere Stufe stellen. Paprikapulver verbrennt schnell und schmeckt dann bitter. Nur etwa 30 Sekunden unterrühren, bis es duftet, dann gleich weiter zum nächsten Schritt."
+            },
+            {
+              "t": "Mit Chilis statt Cayennepfeffer",
+              "x": "Jetzt die geschnittenen Chilis dazugeben und kurz mitbraten. Fang mit einer an. Nachlegen kannst du später immer noch. Getrocknete Chilis einfach hineinbröseln."
+            }
+          ]
+        },
+        {
+          "t": "Gemüse dazu",
+          "min": 3,
+          "x": "Zwiebel, Knoblauch, Kartoffeln, Paprika und Gurken in den Topf geben und unter Rühren kurz mitbraten.",
+          "z": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "d": [
+            {
+              "t": "Reihenfolge",
+              "x": "Erst Zwiebel und Knoblauch etwa 1 Minute mitbraten, bis sie duften. Dann Kartoffeln, Paprika und Gurken dazu und rund 2 Minuten weiterrühren."
+            },
+            {
+              "t": "Worauf achten?",
+              "x": "Mittlere Hitze reicht. Die Kartoffeln müssen jetzt nicht weich werden, das passiert beim Köcheln. Setzt etwas an, einen Schluck von der Brühe dazugeben und den Boden frei rühren."
+            }
+          ]
+        },
+        {
+          "t": "Tomatenmark anrösten",
+          "min": 1,
+          "x": "Tomatenmark einrühren und unter Rühren etwa 1 Minute mitrösten, damit es nicht anbrennt.",
+          "z": [
+            9
+          ],
+          "d": [
+            {
+              "t": "So geht das Anrösten",
+              "x": "In der Mitte etwas Platz schaffen, Tomatenmark auf den Topfboden geben und verrühren. Wird es etwas dunkler und duftet, alles unter Fleisch und Gemüse mischen. Dann sofort weiter mit der Brühe."
+            }
+          ]
+        },
+        {
+          "t": "Köcheln lassen",
+          "min": 20,
+          "x": "Brühe angießen und alles aufkochen. Dann bei mittlerer Hitze 15 bis 20 Minuten köcheln, bis die Kartoffeln weich sind. Ab und zu umrühren. Fertig ist es, wenn ein Messer leicht in die Kartoffel gleitet.",
+          "z": [
+            10
+          ],
+          "d": [
+            {
+              "t": "Brühe vorbereiten",
+              "x": "Brühpulver nach Packung in heißem Wasser auflösen. Mit heißer Brühe kocht der Topf schneller. Nach dem Angießen mit dem Kochlöffel über den Boden schaben, damit sich der braune Belag löst."
+            },
+            {
+              "t": "Aufkochen und köcheln",
+              "x": "Auf hoher Stufe erhitzen, bis es kräftig blubbert. Dann herunterstellen, bis nur noch kleine Blasen aufsteigen. Deckel schräg auflegen, so kocht es nicht über."
+            },
+            {
+              "t": "Zu dick oder zu dünn?",
+              "x": "Zu dick: einen Schluck Wasser dazugeben. Zu dünn: Deckel ganz abnehmen und ein paar Minuten länger köcheln. Du kannst auch einige Kartoffeln am Rand zerdrücken, das bindet."
+            },
+            {
+              "t": "Sind die Kartoffeln gar?",
+              "x": "Nach 15 Minuten den größten Würfel mit dem Messer anstechen. Geht es leicht durch, ist alles fertig. Sonst 3 bis 5 Minuten weiterköcheln und noch einmal testen."
+            }
+          ]
+        },
+        {
+          "t": "Abschmecken",
+          "x": "Erst probieren, dann nachlegen. Schärfer: Cayennepfeffer in kleinen Prisen einrühren, 2 Minuten warten, wieder probieren. Zu scharf: einen Löffel Schmand oder Joghurt auf den Teller geben. Salz erst ganz am Ende, Brühe und Gurken sind schon salzig. Guten Appetit!",
+          "z": [
+            11
+          ],
+          "d": [
+            {
+              "t": "Richtig probieren",
+              "x": "Einen Löffel abnehmen und kurz abkühlen lassen, sonst schmeckst du Salz und Schärfe nicht richtig."
+            },
+            {
+              "t": "Was fehlt noch?",
+              "x": "Schmeckt es flach: eine Prise Salz. Fehlt Säure: ein kleiner Schluck Gurkenwasser aus dem Glas. Zu sauer: eine Prise Zucker."
+            },
+            {
+              "t": "Mit Chilis nachschärfen",
+              "x": "Noch etwas fein gehackte Chili einrühren und 5 Minuten mitköcheln, dann wieder probieren. Frische Chilis geben ihre Schärfe erst nach und nach ab."
+            }
+          ]
+        }
+      ],
+      "tipp": "Reicht für 4 Portionen und verbraucht die ganze 500-g-Packung Hack. Schärfe: 1 TL Cayennepfeffer ist die Menge aus dem Originalrezept. Erst probieren, dann prisenweise nachlegen. Reste bald abkühlen lassen, im Kühlschrank halten sie 2 bis 3 Tage. Beim Einfrieren werden die Kartoffeln etwas weicher, der Geschmack bleibt gut."
     }
-   ],
-   "einkauf": [
-    {
-     "k": "hack",
-     "abt": "Fleisch",
-     "n": "Rinderhackfleisch",
-     "b": 125,
-     "a": "Meine Metzgerei",
-     "pk": "500 g",
-     "pm": 500,
-     "p": 5.79,
-     "laeden": {
-      "aldi": {
-       "a": "Meine Metzgerei",
-       "pk": "500 g",
-       "pm": 500,
-       "p": 5.79
-      },
-      "wasgau": {
-       "a": "Metzgertheke oder Kühlregal",
-       "pk": "500 g",
-       "pm": 500,
-       "p": 6.49,
-       "ca": true
-      }
-     }
-    },
-    {
-     "k": "kart",
-     "abt": "Obst & Gemüse",
-     "n": "Kartoffeln festkochend",
-     "b": 200,
-     "a": "Nur Nur Natur Bio",
-     "pk": "1,5 kg",
-     "pm": 1500,
-     "p": 1.69,
-     "laeden": {
-      "aldi": {
-       "a": "Nur Nur Natur Bio",
-       "pk": "1,5 kg",
-       "pm": 1500,
-       "p": 1.99,
-       "angebot": {
-        "p": 1.69,
-        "von": "2026-12-14",
-        "bis": "2026-12-19"
-       }
-      },
-      "wasgau": {
-       "n": "Speisekartoffeln, festkochend",
-       "pk": "2-kg-Beutel",
-       "pm": 2000,
-       "p": null,
-       "angebot": {
-        "p": 2.99,
-        "von": "2026-12-14",
-        "bis": "2026-12-19"
-       }
-      }
-     }
-    },
-    {
-     "k": "paprika",
-     "abt": "Obst & Gemüse",
-     "n": "Paprika gelb oder rot",
-     "b": 0.5,
-     "a": "",
-     "pk": "1 Stück",
-     "pm": 1,
-     "p": 0.79,
-     "laeden": {
-      "aldi": {
-       "pk": "1 Stück",
-       "pm": 1,
-       "p": 0.79,
-       "ca": true
-      },
-      "wasgau": {
-       "pk": "1 Stück",
-       "pm": 1,
-       "p": 1.29,
-       "ca": true
-      }
-     },
-     "g": true
-    },
-    {
-     "k": "zwiebel",
-     "abt": "Obst & Gemüse",
-     "n": "Zwiebeln",
-     "b": 25,
-     "a": "",
-     "pk": "1,5-kg-Netz",
-     "pm": 1500,
-     "p": 1.39,
-     "laeden": {
-      "aldi": {
-       "pk": "1,5-kg-Netz",
-       "pm": 1500,
-       "p": null,
-       "angebot": {
-        "p": 1.39,
-        "von": "2026-12-14",
-        "bis": "2026-12-19"
-       }
-      },
-      "wasgau": {
-       "n": "Bio-Zwiebeln",
-       "pk": "1-kg-Beutel",
-       "pm": 1000,
-       "p": null,
-       "angebot": {
-        "p": 1.99,
-        "von": "2026-12-14",
-        "bis": "2026-12-19"
-       }
-      }
-     }
-    },
-    {
-     "k": "knobl",
-     "abt": "Obst & Gemüse",
-     "n": "Knoblauch",
-     "b": 2,
-     "a": "",
-     "pk": "200 g",
-     "pm": 200,
-     "p": 0.99,
-     "laeden": {
-      "aldi": {
-       "pk": "200 g",
-       "pm": 200,
-       "p": 0.99,
-       "ca": true
-      },
-      "wasgau": {
-       "pk": "1 Knolle",
-       "pm": 50,
-       "p": 0.99,
-       "ca": true
-      }
-     },
-     "g": true
-    },
-    {
-     "k": "gurken",
-     "abt": "Konserven & Vorrat",
-     "n": "Saure Gurken",
-     "b": 25,
-     "a": "King's Crown, Sorte Kräuter oder Chili",
-     "pk": "300 g Abtropfgewicht",
-     "pm": 300,
-     "p": 1.89,
-     "laeden": {
-      "aldi": {
-       "n": "Genießerfässchen Gurken",
-       "a": "King's Crown, Sorte Kräuter oder Chili",
-       "pk": "300 g Abtropfgewicht",
-       "pm": 300,
-       "p": 1.89
-      },
-      "wasgau": {
-       "n": "Gewürzgurken",
-       "a": "Maidlhof",
-       "pk": "720-ml-Glas",
-       "pm": 360,
-       "p": 2.49,
-       "angebot": {
-        "p": 1.79,
-        "von": "2026-12-14",
-        "bis": "2026-12-19"
-       }
-      }
-     }
-    },
-    {
-     "k": "tmark",
-     "abt": "Konserven & Vorrat",
-     "n": "Tomatenmark",
-     "b": 20,
-     "a": "King's Crown",
-     "pk": "200 g",
-     "pm": 200,
-     "p": 0.89,
-     "laeden": {
-      "aldi": {
-       "a": "King's Crown",
-       "pk": "200 g",
-       "pm": 200,
-       "p": 0.89
-      },
-      "wasgau": {
-       "a": "Mutti",
-       "pk": "Tube, 130 g",
-       "pm": 130,
-       "p": null,
-       "angebot": {
-        "p": 1.29,
-        "von": "2026-12-14",
-        "bis": "2026-12-19"
-       }
-      }
-     }
-    },
-    {
-     "k": "cayenne",
-     "abt": "Gewürze & Brühe",
-     "n": "Cayennepfeffer",
-     "b": 0.5,
-     "a": "online bei Aldi nicht gefunden, im Markt schauen",
-     "pk": "1 Dose",
-     "pm": 30,
-     "p": null,
-     "laeden": {
-      "aldi": {
-       "a": "online bei Aldi nicht gefunden, im Markt schauen",
-       "pk": "1 Dose",
-       "pm": 30,
-       "p": null
-      },
-      "wasgau": {
-       "pk": "1 Dose",
-       "pm": 30,
-       "p": 1.99,
-       "ca": true
-      }
-     }
-    },
-    {
-     "k": "ppulver",
-     "abt": "Gewürze & Brühe",
-     "n": "Paprikapulver edelsüß",
-     "b": 0.75,
-     "a": "Le Gusto",
-     "pk": "50 g",
-     "pm": 50,
-     "p": 0.75,
-     "laeden": {
-      "aldi": {
-       "a": "Le Gusto",
-       "pk": "50 g",
-       "pm": 50,
-       "p": 0.75
-      },
-      "wasgau": {
-       "pk": "1 Dose",
-       "pm": 50,
-       "p": 1.49,
-       "ca": true
-      }
-     }
-    },
-    {
-     "k": "bruehe",
-     "abt": "Gewürze & Brühe",
-     "n": "Rinderbrühe",
-     "b": 4,
-     "a": "Le Gusto",
-     "pk": "Glas, 126 g",
-     "pm": 126,
-     "p": 0.99,
-     "laeden": {
-      "aldi": {
-       "a": "Le Gusto",
-       "pk": "Glas, 126 g",
-       "pm": 126,
-       "p": 0.99
-      },
-      "wasgau": {
-       "pk": "1 Glas",
-       "pm": 100,
-       "p": 1.99,
-       "ca": true
-      }
-     }
-    },
-    {
-     "k": "oel",
-     "n": "Öl",
-     "b": 7,
-     "a": "Bellasan",
-     "pk": "500 ml",
-     "pm": 500,
-     "p": 1.39,
-     "laeden": {
-      "aldi": {
-       "n": "Rapsöl",
-       "a": "Bellasan",
-       "pk": "500 ml",
-       "pm": 500,
-       "p": 1.39,
-       "ca": true
-      },
-      "wasgau": {
-       "n": "Rapsöl",
-       "pk": "750 ml",
-       "pm": 750,
-       "p": null
-      }
-     },
-     "g": true,
-     "v": true
-    }
-   ],
-   "schritte": [
-    {
-     "t": "Schnippeln",
-     "x": "Kartoffeln schälen und in etwa 2 cm große Würfel schneiden, dann werden sie gleichmäßig gar. Paprika putzen und würfeln. Gurken klein schneiden. Zwiebel und Knoblauch fein hacken.",
-     "z": [
-      2,
-      3,
-      4,
-      0,
-      1
-     ]
-    },
-    {
-     "t": "Hack anbraten",
-     "min": 6,
-     "x": "Öl in einem großen Topf stark erhitzen. Hack hineingeben und krümelig braun braten. Am Anfang kurz in Ruhe lassen, dann bekommt es mehr Geschmack.",
-     "z": [
-      5,
-      6
-     ]
-    },
-    {
-     "t": "Scharf würzen",
-     "x": "Hitze etwas herunterdrehen. Paprikapulver, Cayennepfeffer und etwas Pfeffer unter das Hack rühren. 1 TL Cayennepfeffer ist schon richtig scharf. Magst du es milder, nimm erst einen halben. Mehr geht später immer noch.",
-     "z": [
-      7,
-      8
-     ]
-    },
-    {
-     "t": "Gemüse dazu",
-     "min": 3,
-     "x": "Zwiebel, Knoblauch, Kartoffeln, Paprika und Gurken in den Topf geben und unter Rühren kurz mitbraten.",
-     "z": [
-      0,
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "t": "Tomatenmark anrösten",
-     "min": 1,
-     "x": "Tomatenmark einrühren und unter Rühren etwa 1 Minute mitrösten, damit es nicht anbrennt.",
-     "z": [
-      9
-     ]
-    },
-    {
-     "t": "Köcheln lassen",
-     "min": 20,
-     "x": "Brühe angießen und alles aufkochen. Dann bei mittlerer Hitze 15 bis 20 Minuten köcheln, bis die Kartoffeln weich sind. Ab und zu umrühren. Fertig ist es, wenn ein Messer leicht in die Kartoffel gleitet.",
-     "z": [
-      10
-     ]
-    },
-    {
-     "t": "Abschmecken",
-     "x": "Erst probieren, dann nachlegen. Schärfer: Cayennepfeffer in kleinen Prisen einrühren, 2 Minuten warten, wieder probieren. Zu scharf: einen Löffel Schmand oder Joghurt auf den Teller geben. Salz erst ganz am Ende, Brühe und Gurken sind schon salzig. Guten Appetit!",
-     "z": [
-      11
-     ]
-    }
-   ],
-   "tipp": "Reicht für 4 Portionen und verbraucht die ganze 500-g-Packung Hack. Schärfe: 1 TL Cayennepfeffer ist die Menge aus dem Originalrezept. Erst probieren, dann prisenweise nachlegen. Reste bald abkühlen lassen, im Kühlschrank halten sie 2 bis 3 Tage. Beim Einfrieren werden die Kartoffeln etwas weicher, der Geschmack bleibt gut."
-  }
- ]
+  ]
 }

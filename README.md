@@ -24,3 +24,5 @@ Ein Eintrag in `einkauf` kann Preise je Laden haben:
 - `angebot` ist optional und gilt von `von` bis `bis` einschließlich.
 - Ohne `laeden` gelten die alten Felder als Aldi-Preis. Fehlt ein Laden in `laeden`, ist sein Preis unbekannt.
 - `angebotStand` (Text) am Rezept steht unter der Einkaufsliste.
+
+Kochschritte (`schritte`) können zusätzlich `d` haben: `[{"t":"Gurken: kleine Stücke","x":"So geht es genau …"}]`. Jeder Eintrag erscheint im Schritt als aufklappbare Erklärung. Bei neuen Rezepten immer ausfüllen: Schnittform und Größe, Hitze, woran man erkennt, dass es fertig ist.
