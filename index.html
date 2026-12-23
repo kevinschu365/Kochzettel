@@ -348,11 +348,11 @@ function render(){
 }
 function card(r){
   const sm=total(r,por(r),laden(r));
-  return `<a class="rc" href="#r-${esc(r.id)}"><div class="buehne">${r.status==='vorschlag'?'<span class="fahne">Vorschlag</span>':''}${beilage(r)}${bild(r,'',weiss(r))}</div><div class="rt"><h3>${esc(r.titel)}</h3><p>${esc(r.kurz)}</p><div class="meta"><span class="pill geld">${sm.ohne?(sm.mit?'mind. '+eur(sm.s):'Preis unbekannt'):'ca. '+eur(sm.s)}</span><span class="pill">${esc(r.zeit)} Min</span>${(r.tags||[]).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div></div></a>`;
+  return `<a class="rc" href="#r-${esc(r.id)}"><div class="buehne">${r.status==='vorschlag'?'<span class="fahne">Vorschlag</span>':''}${r.liste?LEER:beilage(r)+bild(r,'',weiss(r))}</div><div class="rt"><h3>${esc(r.titel)}</h3><p>${esc(r.kurz)}</p><div class="meta"><span class="pill geld">${sm.ohne?(sm.mit?'mind. '+eur(sm.s):'Preis unbekannt'):'ca. '+eur(sm.s)}</span>${r.liste?'':`<span class="pill">${esc(r.zeit)} Min</span>`}${(r.tags||[]).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div></div></a>`;
 }
 function head(t,s,back){
   hd.parentNode.className=back?'klein':'';const wort=Math.max(...String(t||'').split(/[ -]+/).map(w=>w.length)); // lange Wörter kleiner statt zerhackt
-  hd.innerHTML=back?`<a class="back" href="#">‹ Alle Rezepte</a><div class="hk"><div><h1 class="${wort>15?'l2':wort>11?'l1':''}">${esc(t)}</h1><span class="zeit">${UHR}${esc(back.zeit)} Min</span></div><div class="bild">${bild(back,'',true)}</div></div>${s?`<p>${esc(s)}</p>`:''}`
+  hd.innerHTML=back?`<a class="back" href="#">‹ Alle Rezepte</a><div class="hk"><div><h1 class="${wort>15?'l2':wort>11?'l1':''}">${esc(t)}</h1>${back.liste?'':`<span class="zeit">${UHR}${esc(back.zeit)} Min</span>`}</div><div class="bild">${bild(back,'',true)}</div></div>${s?`<p>${esc(s)}</p>`:''}`
     :`<div class="hk"><div><h1>${esc(t)}</h1><p>${esc(s)}</p></div><div class="bild">${bild({},'topf',true)}</div></div>`;
 }
 
@@ -428,13 +428,13 @@ function detail(r){
   const p=por(r);
   let h=note?`<div class="msg">${esc(note)}</div>`:'';
   if(r.status==='vorschlag')h+=`<button class="big" id="pick">Dieses Rezept nehmen</button>`;
-  h+=`<div class="por"><span>Portionen</span><button class="rnd" id="pm" aria-label="Weniger Portionen">−</button><b>${p}</b><button class="rnd" id="pp" aria-label="Mehr Portionen">+</button></div>`;
+  if(!r.liste)h+=`<div class="por"><span>Portionen</span><button class="rnd" id="pm" aria-label="Weniger Portionen">−</button><b>${p}</b><button class="rnd" id="pp" aria-label="Mehr Portionen">+</button></div>`;
   if(r.auslegung)h+=p===r.standard?`<p class="aus">Passt genau zu: ${esc(r.auslegung)}</p>`:`<p class="aus">Ausgelegt auf ${esc(r.auslegung)} = ${r.standard} Portionen. <button class="lnk" id="std">Zurückstellen</button></p>`;
-  h+=`<div class="tabs" role="tablist"><button role="tab" aria-selected="${ui.tab==='einkauf'}" data-tab="einkauf">${KORB}Einkaufen</button><button role="tab" aria-selected="${ui.tab==='kochen'}" data-tab="kochen">${TOPFI}Kochen</button></div>`;
+  if(!r.liste)h+=`<div class="tabs" role="tablist"><button role="tab" aria-selected="${ui.tab==='einkauf'}" data-tab="einkauf">${KORB}Einkaufen</button><button role="tab" aria-selected="${ui.tab==='kochen'}" data-tab="kochen">${TOPFI}Kochen</button></div>`;
   h+=ui.tab==='einkauf'?shop(r):cook(r);
   if(r.tipp)h+=`<div class="hint" style="margin-top:22px">${LAMPE}<div><b>Tipp:</b> ${esc(r.tipp)}</div></div>`;
-  h+=`<p class="src">Quelle: ${/^https:\/\//.test(r.url||'')?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.quelle)}</a>`:esc(r.quelle)}, für dich angepasst.</p>`;
-  h+=`<button class="del" id="del">${r.status==='vorschlag'?'Vorschlag verwerfen':'Rezept löschen'}</button>`;
+  if(!r.liste)h+=`<p class="src">Quelle: ${/^https:\/\//.test(r.url||'')?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.quelle)}</a>`:esc(r.quelle)}, für dich angepasst.</p>`;
+  h+=`<button class="del" id="del">${r.status==='vorschlag'?'Vorschlag verwerfen':r.liste?'Liste löschen':'Rezept löschen'}</button>`;
   const sc=$('steps')?.scrollLeft;
   app.innerHTML=h;
   if(ui.tab==='kochen'){const el=$('steps');if(sc!=null)el.scrollLeft=sc;el.addEventListener('scroll',()=>{const i=Math.round(el.scrollLeft/el.clientWidth);ui.step=i;$('pos').textContent=(i+1)+'/'+(r.schritte||[]).length;$('prev').disabled=i<=0;$('next').disabled=i>=(r.schritte||[]).length-1},{passive:true});$('prev').disabled=ui.step<=0;$('pos').textContent=(ui.step+1)+'/'+(r.schritte||[]).length;$('next').disabled=ui.step>=(r.schritte||[]).length-1;paintTimer()}

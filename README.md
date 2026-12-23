@@ -26,3 +26,5 @@ Ein Eintrag in `einkauf` kann Preise je Laden haben:
 - `angebotStand` (Text) am Rezept steht unter der Einkaufsliste.
 
 Kochschritte (`schritte`) können zusätzlich `d` haben: `[{"t":"Gurken: kleine Stücke","x":"So geht es genau …"}]`. Jeder Eintrag erscheint im Schritt als aufklappbare Erklärung. Bei neuen Rezepten immer ausfüllen: Schnittform und Größe, Hitze, woran man erkennt, dass es fertig ist.
+
+Reine Einkaufsliste ohne Kochanleitung: `"liste": true` am Eintrag. Dann entfallen Portionen, Zeit, Kochen-Reiter und Quelle. Ohne `b` zählt jeder Artikel als eine Packung.

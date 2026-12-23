@@ -2,6 +2,552 @@
   "stand": "2026-12-23",
   "rezepte": [
     {
+      "id": "einkauf-feiertage-2026",
+      "liste": true,
+      "titel": "Einkauf für die Feiertage",
+      "kurz": "Alles auf einem Zettel: Fajitas, Arrabbiata, Frühstück, Abendbrot und Hundefutter",
+      "status": "gewaehlt",
+      "erstellt": "2026-12-23T14:00:00",
+      "tags": [
+        "23. Dezember"
+      ],
+      "basis": 1,
+      "standard": 1,
+      "preisStand": "23.12.2026",
+      "angebotStand": "Aldi-Süd-Website vom 23.12. und Wasgau-Prospekt, gültig 21. bis 24.12.2026",
+      "zutaten": [],
+      "einkauf": [
+        {
+          "k": "paprika",
+          "abt": "Obst & Gemüse",
+          "n": "Paprika-Mix",
+          "a": "",
+          "pk": "500-g-Beutel",
+          "pm": 500,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Paprika rot",
+              "a": "Natur Lieblinge",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 1.59
+            },
+            "wasgau": {
+              "pk": "500-g-Beutel",
+              "pm": 500,
+              "p": null,
+              "angebot": {
+                "p": 2.99,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "zwiebel",
+          "abt": "Obst & Gemüse",
+          "n": "Speisezwiebeln",
+          "a": "",
+          "pk": "1-kg-Beutel",
+          "pm": 1000,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Speisezwiebeln rot",
+              "a": "Natur Lieblinge",
+              "pk": "1 kg",
+              "pm": 1000,
+              "p": 1.29
+            },
+            "wasgau": {
+              "pk": "1-kg-Beutel",
+              "pm": 1000,
+              "p": null,
+              "angebot": {
+                "p": 1.29,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "knobl",
+          "abt": "Obst & Gemüse",
+          "n": "Knoblauch",
+          "a": "",
+          "pk": "1 Knolle",
+          "pm": 8,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
+            "wasgau": {
+              "pk": "1 Knolle",
+              "pm": 8,
+              "p": 0.99,
+              "ca": true
+            }
+          }
+        },
+        {
+          "k": "avocado",
+          "abt": "Obst & Gemüse",
+          "n": "Avocado",
+          "a": "",
+          "pk": "1 Stück",
+          "pm": 1,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
+            "wasgau": {
+              "pk": "1 Stück",
+              "pm": 1,
+              "p": null,
+              "angebot": {
+                "p": 2.49,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "mit App 1,99 €, noch leicht fest nehmen"
+            }
+          }
+        },
+        {
+          "k": "feldsalat",
+          "abt": "Obst & Gemüse",
+          "n": "Feldsalat",
+          "a": "",
+          "pk": "150 g",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "p": 0.95
+            },
+            "wasgau": {
+              "p": null,
+              "angebot": {
+                "p": 1.11,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "bananen",
+          "abt": "Obst & Gemüse",
+          "n": "Bananen",
+          "a": "",
+          "pk": "3 Stück",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
+            "wasgau": {
+              "a": "Chiquita, 1,99 € je kg, 3 Stück ca. 600 g",
+              "p": null,
+              "angebot": {
+                "p": 1.2,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "broetchen",
+          "abt": "Brot",
+          "n": "Brötchen",
+          "a": "",
+          "pk": "1 Packung",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Weizenbrötchen zum Aufbacken",
+              "a": "Goldähren",
+              "pk": "300 g",
+              "p": 0.59
+            },
+            "wasgau": {
+              "n": "Wasgauer Brötchen",
+              "a": "Bäckertheke, heute einfrieren",
+              "pk": "5 Stück",
+              "p": null,
+              "angebot": {
+                "p": 1,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "pute",
+          "abt": "Fleisch",
+          "n": "Premium-Putenschnitzel",
+          "a": "",
+          "pk": "400 g",
+          "pm": 400,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Putenschnitzel",
+              "a": "Meine Metzgerei, Kühlregal",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 6.99
+            },
+            "wasgau": {
+              "pk": "400 g",
+              "pm": 400,
+              "p": 7.56,
+              "angebot": {
+                "p": 5.16,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "Metzgertheke, 1,29 € je 100 g"
+            }
+          }
+        },
+        {
+          "k": "burrata",
+          "abt": "Kühlregal",
+          "n": "Burrata",
+          "a": "",
+          "pk": "250-g-Becher",
+          "pm": 250,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "a": "Cucina, eine Kugel reicht für den 26.",
+              "pk": "125 g",
+              "pm": 125,
+              "p": 1.89
+            },
+            "wasgau": {
+              "pk": "250-g-Becher",
+              "pm": 250,
+              "p": null,
+              "angebot": {
+                "p": 1.49,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "Rewe, nicht in jedem Markt"
+            }
+          }
+        },
+        {
+          "k": "creme",
+          "abt": "Kühlregal",
+          "n": "Crème fraîche",
+          "a": "",
+          "pk": "Becher, 125 bis 150 g",
+          "pm": 125,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Creme leicht, Pur",
+              "a": "Milsani",
+              "pk": "200 g",
+              "pm": 200,
+              "p": 0.69
+            },
+            "wasgau": {
+              "pk": "Becher, 125 bis 150 g",
+              "pm": 125,
+              "p": 1.39,
+              "angebot": {
+                "p": 0.99,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "Dr. Oetker"
+            }
+          }
+        },
+        {
+          "k": "eier",
+          "abt": "Kühlregal",
+          "n": "Eier",
+          "a": "",
+          "pk": "6 Stück",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Advents-Eier",
+              "a": "Landfreude",
+              "p": 0.99
+            },
+            "wasgau": {
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "joghurt",
+          "abt": "Kühlregal",
+          "n": "Naturjoghurt",
+          "a": "",
+          "pk": "500 g",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "a": "Weihenstephan",
+              "p": 0.88
+            },
+            "wasgau": {
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "kaese",
+          "abt": "Kühlregal",
+          "n": "Käsescheiben",
+          "a": "",
+          "pk": "1 Packung",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "a": "Milsani, z. B. Edamer oder Butterkäse",
+              "pk": "150 g",
+              "p": 0.99
+            },
+            "wasgau": {
+              "a": "Leerdammer",
+              "pk": "100 bis 140 g",
+              "p": null,
+              "angebot": {
+                "p": 1.39,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "milch",
+          "abt": "Kühlregal",
+          "n": "Milch",
+          "a": "",
+          "pk": "1 l",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "H-Milch 3,5 %",
+              "a": "Weihenstephan",
+              "p": 0.95
+            },
+            "wasgau": {
+              "n": "Frische Milch",
+              "a": "Berchtesgadener Land",
+              "p": null,
+              "angebot": {
+                "p": 0.99,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "tortilla",
+          "abt": "Konserven & Vorrat",
+          "n": "Weizentortillas",
+          "a": "",
+          "pk": "1 Packung, mind. 6 Stück",
+          "pm": 6,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Weizen-Wraps",
+              "a": "Goldähren",
+              "pk": "496 g",
+              "pm": 6,
+              "p": 1.59
+            },
+            "wasgau": {
+              "pk": "1 Packung, mind. 6 Stück",
+              "pm": 6,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "penne",
+          "abt": "Konserven & Vorrat",
+          "n": "Penne",
+          "a": "",
+          "pk": "500 g",
+          "pm": 500,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "a": "Cucina",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 0.59
+            },
+            "wasgau": {
+              "pk": "500 g",
+              "pm": 500,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "tomaten",
+          "abt": "Konserven & Vorrat",
+          "n": "Gehackte Tomaten",
+          "a": "",
+          "pk": "1 Dose, 400 g",
+          "pm": 400,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Bio-Tomaten gehackt",
+              "a": "Bio, Sorte Natur",
+              "pk": "400 g",
+              "pm": 400,
+              "p": 0.65
+            },
+            "wasgau": {
+              "pk": "1 Dose, 400 g",
+              "pm": 400,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "muesli",
+          "abt": "Konserven & Vorrat",
+          "n": "Müsli",
+          "a": "",
+          "pk": "1 Packung",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "n": "Bio-Müsli, 5-Kornmix",
+              "a": "Bio",
+              "pk": "750 g",
+              "p": 1.69
+            },
+            "wasgau": {
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "gewuerz",
+          "abt": "Gewürze & Brühe",
+          "n": "Fajita-Gewürz",
+          "a": "",
+          "pk": "1 Tüte",
+          "pm": 1,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
+            "wasgau": {
+              "pk": "1 Tüte",
+              "pm": 1,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "chili",
+          "abt": "Gewürze & Brühe",
+          "n": "Chiliflocken",
+          "a": "",
+          "pk": "1 Dose",
+          "pm": 20,
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
+            "wasgau": {
+              "pk": "1 Dose",
+              "pm": 20,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "hund",
+          "abt": "Haustier",
+          "n": "Hundefutter",
+          "a": "",
+          "pk": "deine übliche Sorte, reicht bis Montag",
+          "p": null,
+          "laeden": {
+            "aldi": {
+              "a": "z. B. Romeo Premium Trockenfutter, 3 kg für 3,75 €",
+              "p": null
+            },
+            "wasgau": {
+              "a": "z. B. Beneful Trockenfutter, 1,2 bis 1,4 kg für 3,99 €",
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "oel",
+          "abt": "Konserven & Vorrat",
+          "n": "Öl",
+          "a": "",
+          "pk": "",
+          "p": null,
+          "v": true
+        },
+        {
+          "k": "olivenoel",
+          "abt": "Konserven & Vorrat",
+          "n": "Olivenöl",
+          "a": "",
+          "pk": "",
+          "p": null,
+          "v": true
+        },
+        {
+          "k": "butter",
+          "abt": "Konserven & Vorrat",
+          "n": "Butter",
+          "a": "",
+          "pk": "",
+          "p": null,
+          "v": true
+        },
+        {
+          "k": "salz",
+          "abt": "Konserven & Vorrat",
+          "n": "Salz, Pfeffer und Zucker",
+          "a": "",
+          "pk": "",
+          "p": null,
+          "v": true
+        }
+      ],
+      "schritte": [],
+      "tipp": "Die Läden sind vom 25. bis 27. Dezember zu, am 27. ist Sonntag. Pute heute einfrieren und ab dem 24. morgens im Kühlschrank auftauen. Bei Burrata und Joghurt aufs Datum schauen."
+    },
+    {
       "id": "fajitas-pute",
       "titel": "Fajitas mit Pute aus der Pfanne",
       "kurz": "Würzige Putenstreifen mit Paprika und Zwiebel in warmen Tortillas",
@@ -223,9 +769,11 @@
           "p": null,
           "laeden": {
             "aldi": {
-              "p": null,
-              "a": "online nicht gefunden, im Markt schauen",
-              "n": "Weizentortillas (Wraps)"
+              "n": "Weizen-Wraps",
+              "a": "Goldähren",
+              "pk": "496 g",
+              "pm": 6,
+              "p": 1.59
             },
             "wasgau": {
               "pk": "1 Packung, mind. 6 Stück",
