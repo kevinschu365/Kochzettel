@@ -5,9 +5,9 @@
       "id": "einkauf-feiertage-2026",
       "liste": true,
       "titel": "Einkauf für die Feiertage",
-      "kurz": "Alles auf einem Zettel: Fajitas, Arrabbiata, Frühstück, Abendbrot und Hundefutter",
+      "kurz": "Alles auf einem Zettel: Philly-Wraps, Arrabbiata, Frühstück, Abendbrot und Hundefutter",
       "status": "gewaehlt",
-      "erstellt": "2026-12-23T14:00:00",
+      "erstellt": "2026-12-23T15:01:00",
       "tags": [
         "23. Dezember"
       ],
@@ -91,32 +91,6 @@
               "pm": 8,
               "p": 0.99,
               "ca": true
-            }
-          }
-        },
-        {
-          "k": "avocado",
-          "abt": "Obst & Gemüse",
-          "n": "Avocado",
-          "a": "",
-          "pk": "1 Stück",
-          "pm": 1,
-          "p": null,
-          "laeden": {
-            "aldi": {
-              "p": null,
-              "a": "online nicht gefunden, im Markt schauen"
-            },
-            "wasgau": {
-              "pk": "1 Stück",
-              "pm": 1,
-              "p": null,
-              "angebot": {
-                "p": 2.49,
-                "von": "2026-12-21",
-                "bis": "2026-12-24"
-              },
-              "a": "mit App 1,99 €, noch leicht fest nehmen"
             }
           }
         },
@@ -249,35 +223,6 @@
           }
         },
         {
-          "k": "creme",
-          "abt": "Kühlregal",
-          "n": "Crème fraîche",
-          "a": "",
-          "pk": "Becher, 125 bis 150 g",
-          "pm": 125,
-          "p": null,
-          "laeden": {
-            "aldi": {
-              "n": "Creme leicht, Pur",
-              "a": "Milsani",
-              "pk": "200 g",
-              "pm": 200,
-              "p": 0.69
-            },
-            "wasgau": {
-              "pk": "Becher, 125 bis 150 g",
-              "pm": 125,
-              "p": 1.39,
-              "angebot": {
-                "p": 0.99,
-                "von": "2026-12-21",
-                "bis": "2026-12-24"
-              },
-              "a": "Dr. Oetker"
-            }
-          }
-        },
-        {
           "k": "eier",
           "abt": "Kühlregal",
           "n": "Eier",
@@ -316,18 +261,23 @@
           "k": "kaese",
           "abt": "Kühlregal",
           "n": "Käsescheiben",
+          "b": 250,
           "a": "",
           "pk": "1 Packung",
+          "pm": 140,
           "p": null,
           "laeden": {
             "aldi": {
-              "a": "Milsani, z. B. Edamer oder Butterkäse",
-              "pk": "150 g",
-              "p": 0.99
+              "n": "Butterkäse Scheiben",
+              "a": "Milsani",
+              "pk": "400 g",
+              "pm": 400,
+              "p": 2.45
             },
             "wasgau": {
               "a": "Leerdammer",
               "pk": "100 bis 140 g",
+              "pm": 140,
               "p": null,
               "angebot": {
                 "p": 1.39,
@@ -450,26 +400,6 @@
           }
         },
         {
-          "k": "gewuerz",
-          "abt": "Gewürze & Brühe",
-          "n": "Fajita-Gewürz",
-          "a": "",
-          "pk": "1 Tüte",
-          "pm": 1,
-          "p": null,
-          "laeden": {
-            "aldi": {
-              "p": null,
-              "a": "online nicht gefunden, im Markt schauen"
-            },
-            "wasgau": {
-              "pk": "1 Tüte",
-              "pm": 1,
-              "p": null
-            }
-          }
-        },
-        {
           "k": "chili",
           "abt": "Gewürze & Brühe",
           "n": "Chiliflocken",
@@ -504,6 +434,30 @@
             "wasgau": {
               "a": "z. B. Beneful Trockenfutter, 1,2 bis 1,4 kg für 3,99 €",
               "p": null
+            }
+          }
+        },
+        {
+          "k": "ppulver",
+          "abt": "Gewürze & Brühe",
+          "n": "Paprikapulver edelsüß",
+          "a": "",
+          "pk": "50 g",
+          "pm": 50,
+          "p": null,
+          "v": true,
+          "laeden": {
+            "aldi": {
+              "a": "Le Gusto",
+              "pk": "50 g",
+              "pm": 50,
+              "p": 0.75
+            },
+            "wasgau": {
+              "pk": "1 Dose",
+              "pm": 50,
+              "p": 1.49,
+              "ca": true
             }
           }
         },
@@ -548,20 +502,20 @@
       "tipp": "Die Läden sind vom 25. bis 27. Dezember zu, am 27. ist Sonntag. Pute heute einfrieren und ab dem 24. morgens im Kühlschrank auftauen. Bei Burrata und Joghurt aufs Datum schauen."
     },
     {
-      "id": "fajitas-pute",
-      "titel": "Fajitas mit Pute aus der Pfanne",
-      "kurz": "Würzige Putenstreifen mit Paprika und Zwiebel in warmen Tortillas",
-      "suche": "Fajitas",
+      "id": "philly-cheese-wraps-pute",
+      "titel": "Philly Cheese Steak Wraps mit Pute",
+      "kurz": "Dünne Putenstreifen, Paprika, Zwiebeln und viel geschmolzener Käse im Weizen-Wrap",
+      "suche": "Philly Cheese Steak",
       "status": "gewaehlt",
-      "erstellt": "2026-12-23T12:00:00",
+      "erstellt": "2026-12-23T15:00:00",
       "basis": 2,
       "standard": 2,
       "quelle": "Eigenes Rezept von Claude",
       "preisStand": "23.12.2026",
       "angebotStand": "Aldi-Süd-Website vom 23.12. und Wasgau-Prospekt, gültig 21. bis 24.12.2026",
-      "zeit": 25,
+      "zeit": 30,
       "tags": [
-        "Tex-Mex",
+        "mit Käse",
         "1. Weihnachtstag"
       ],
       "auslegung": "400 g Putenschnitzel",
@@ -574,7 +528,7 @@
         {
           "m": 2,
           "e": "Stück",
-          "n": "Paprika, rot und gelb"
+          "n": "Paprika"
         },
         {
           "m": 1,
@@ -582,24 +536,19 @@
           "n": "Zwiebel"
         },
         {
-          "m": 6,
+          "m": 150,
+          "e": "g",
+          "n": "Käsescheiben"
+        },
+        {
+          "m": 4,
           "e": "Stück",
-          "n": "Weizentortillas"
+          "n": "Weizen-Wraps"
         },
         {
           "m": 1,
-          "e": "Tüte",
-          "n": "Fajita-Gewürz"
-        },
-        {
-          "m": 1,
-          "e": "",
-          "n": "Avocado"
-        },
-        {
-          "m": 1,
-          "e": "Becher",
-          "n": "Crème fraîche"
+          "e": "TL",
+          "n": "Paprikapulver edelsüß"
         },
         {
           "m": 2,
@@ -609,7 +558,7 @@
         {
           "m": null,
           "e": "nach Geschmack",
-          "n": "Salz"
+          "n": "Salz und Pfeffer"
         }
       ],
       "einkauf": [
@@ -702,59 +651,32 @@
           }
         },
         {
-          "k": "avocado",
-          "abt": "Obst & Gemüse",
-          "n": "Avocado",
-          "b": 0.5,
-          "a": "",
-          "pk": "1 Stück",
-          "pm": 1,
-          "p": null,
-          "laeden": {
-            "aldi": {
-              "p": null,
-              "a": "online nicht gefunden, im Markt schauen"
-            },
-            "wasgau": {
-              "pk": "1 Stück",
-              "pm": 1,
-              "p": null,
-              "angebot": {
-                "p": 2.49,
-                "von": "2026-12-21",
-                "bis": "2026-12-24"
-              },
-              "a": "mit App 1,99 €, noch leicht fest nehmen"
-            }
-          }
-        },
-        {
-          "k": "creme",
+          "k": "kaese",
           "abt": "Kühlregal",
-          "n": "Crème fraîche",
-          "b": 62.5,
+          "n": "Käsescheiben",
+          "b": 75,
           "a": "",
-          "pk": "Becher, 125 bis 150 g",
-          "pm": 125,
+          "pk": "1 Packung",
+          "pm": 140,
           "p": null,
           "laeden": {
             "aldi": {
-              "n": "Creme leicht, Pur",
+              "n": "Butterkäse Scheiben",
               "a": "Milsani",
-              "pk": "200 g",
-              "pm": 200,
-              "p": 0.69
+              "pk": "400 g",
+              "pm": 400,
+              "p": 2.45
             },
             "wasgau": {
-              "pk": "Becher, 125 bis 150 g",
-              "pm": 125,
-              "p": 1.39,
+              "a": "Leerdammer",
+              "pk": "100 bis 140 g",
+              "pm": 140,
+              "p": null,
               "angebot": {
-                "p": 0.99,
+                "p": 1.39,
                 "von": "2026-12-21",
                 "bis": "2026-12-24"
-              },
-              "a": "Dr. Oetker"
+              }
             }
           }
         },
@@ -762,7 +684,7 @@
           "k": "tortilla",
           "abt": "Konserven & Vorrat",
           "n": "Weizentortillas",
-          "b": 3,
+          "b": 2,
           "a": "",
           "pk": "1 Packung, mind. 6 Stück",
           "pm": 6,
@@ -783,23 +705,27 @@
           }
         },
         {
-          "k": "gewuerz",
+          "k": "ppulver",
           "abt": "Gewürze & Brühe",
-          "n": "Fajita-Gewürz",
-          "b": 0.5,
+          "n": "Paprikapulver edelsüß",
+          "b": 1.5,
           "a": "",
-          "pk": "1 Tüte",
-          "pm": 1,
+          "pk": "50 g",
+          "pm": 50,
           "p": null,
+          "v": true,
           "laeden": {
             "aldi": {
-              "p": null,
-              "a": "online nicht gefunden, im Markt schauen"
+              "a": "Le Gusto",
+              "pk": "50 g",
+              "pm": 50,
+              "p": 0.75
             },
             "wasgau": {
-              "pk": "1 Tüte",
-              "pm": 1,
-              "p": null
+              "pk": "1 Dose",
+              "pm": 50,
+              "p": 1.49,
+              "ca": true
             }
           }
         },
@@ -826,24 +752,24 @@
         {
           "t": "Schnippeln",
           "min": 10,
-          "x": "Zuerst Paprika und Zwiebel in Streifen schneiden, danach erst das Fleisch. So brauchst du nur ein Brett und nichts Rohes kommt ans Gemüse.",
+          "x": "Zuerst Zwiebel und Paprika in Streifen schneiden, danach erst das Fleisch in sehr dünne Streifen.",
           "z": [
-            1,
             2,
+            1,
             0
           ],
           "d": [
             {
-              "t": "Paprika: Streifen, knapp 1 cm breit",
-              "x": "Halbieren, Stiel, Kerne und helle Wände entfernen. Die Hälften mit der Hautseite nach unten legen und längs in knapp 1 cm breite Streifen schneiden."
-            },
-            {
               "t": "Zwiebel: halbe Ringe, etwa 5 mm",
-              "x": "Schälen, von oben nach unten halbieren und mit der flachen Seite aufs Brett legen. Quer in etwa 5 mm dicke Scheiben schneiden und mit den Fingern auseinanderziehen."
+              "x": "Schälen, von oben nach unten halbieren und mit der flachen Seite aufs Brett legen. Quer in etwa 5 mm dicke Scheiben schneiden und auseinanderziehen."
             },
             {
-              "t": "Pute: fingerbreite Streifen",
-              "x": "Das Fleisch muss ganz aufgetaut sein. Mit Küchenpapier trocken tupfen und quer zur Faser in etwa 1,5 cm breite und 5 cm lange Streifen schneiden. Quer zur Faser heißt: nicht den feinen Linien im Fleisch folgen, sondern sie durchschneiden. So bleibt es zart."
+              "t": "Paprika: dünne Streifen, etwa 5 mm",
+              "x": "Halbieren, Stiel, Kerne und helle Wände entfernen. Längs in etwa 5 mm breite Streifen schneiden."
+            },
+            {
+              "t": "Pute: so dünn wie möglich",
+              "x": "Mit Küchenpapier trocken tupfen und quer zur Faser in etwa 3 bis 5 mm dünne Streifen schneiden, also die feinen Linien im Fleisch durchschneiden. Ein scharfes Messer hilft. Die Pute muss ganz aufgetaut sein."
             },
             {
               "t": "Danach sauber machen",
@@ -852,40 +778,42 @@
           ]
         },
         {
-          "t": "Fleisch würzen",
-          "min": 5,
-          "x": "Putenstreifen in einer Schüssel mit 1 EL Öl und dem Fajita-Gewürz mischen und 5 Minuten stehen lassen.",
+          "t": "Gemüse braten",
+          "min": 10,
+          "x": "1 EL Öl in einer großen Pfanne erhitzen. Zwiebel und Paprika mit einer Prise Salz etwa 10 Minuten bei mittlerer Hitze braten, dann auf einen Teller geben.",
           "z": [
-            0,
-            4,
+            2,
+            1,
+            6,
             7
           ],
           "d": [
             {
-              "t": "Wie viel Gewürz?",
-              "x": "Erst etwa zwei Drittel der Tüte nehmen, den Rest später zum Gemüse geben. Steht auf der Packung eine andere Menge, halte dich daran."
+              "t": "Wann ist es fertig?",
+              "x": "Beides ist weich und die Zwiebel goldbraun. Die Zeit lohnt sich, dadurch werden die Zwiebeln süß."
             },
             {
-              "t": "Noch kein Salz",
-              "x": "Fertige Gewürzmischungen enthalten meist schon Salz. Erst am Ende probieren."
+              "t": "Es wird zu dunkel?",
+              "x": "Hitze etwas herunterstellen und 2 EL Wasser einrühren. Das löst auch den braunen Belag vom Boden."
             }
           ]
         },
         {
           "t": "Pute anbraten",
-          "min": 6,
-          "x": "Große Pfanne stark erhitzen, Fleisch nebeneinander hineinlegen und rundum braun braten. Danach auf einen sauberen Teller legen.",
+          "min": 4,
+          "x": "Pfanne stark erhitzen und 1 EL Öl hineingeben. Putenstreifen 3 bis 4 Minuten rundum braun braten.",
           "z": [
-            0
+            0,
+            6
           ],
           "d": [
             {
               "t": "Wann ist die Pfanne heiß genug?",
-              "x": "Etwa 2 Minuten auf hoher Stufe erhitzen. Ein Fleischstreifen muss sofort laut zischen. Das Öl ist schon am Fleisch, du brauchst kein weiteres."
+              "x": "Ein Fleischstreifen muss sofort laut zischen. Raucht das Öl, kurz vom Herd ziehen."
             },
             {
               "t": "So wird es braun",
-              "x": "2 Minuten nicht bewegen, dann wenden und noch 3 bis 4 Minuten braten. Passt nicht alles nebeneinander, in zwei Runden braten, sonst kocht es im eigenen Saft."
+              "x": "Fleisch verteilen und 1 bis 2 Minuten nicht rühren, dann wenden. Passt nicht alles nebeneinander, in zwei Runden braten."
             },
             {
               "t": "Ist die Pute gar?",
@@ -894,82 +822,75 @@
           ]
         },
         {
-          "t": "Gemüse braten",
-          "min": 7,
-          "x": "1 EL Öl in dieselbe Pfanne geben. Paprika und Zwiebel bei mittlerer bis hoher Hitze 6 bis 7 Minuten braten, dann das restliche Gewürz unterrühren.",
+          "t": "Würzen und mischen",
+          "min": 1,
+          "x": "Hitze auf mittlere Stufe stellen. Gemüse zurück in die Pfanne geben und alles mit Paprikapulver, Salz und kräftig Pfeffer mischen.",
           "z": [
             1,
             2,
-            7,
-            4
-          ],
-          "d": [
-            {
-              "t": "Wann ist es fertig?",
-              "x": "Die Zwiebel ist weich und an den Rändern braun, die Paprika hat noch leichten Biss und einzelne dunkle Stellen."
-            },
-            {
-              "t": "Es wird zu dunkel?",
-              "x": "Hitze etwas herunterstellen und 2 EL Wasser dazugeben. Damit löst sich auch der braune Belag, der viel Geschmack hat."
-            }
-          ]
-        },
-        {
-          "t": "Avocado vorbereiten",
-          "x": "Während das Gemüse brät: Avocado aufschneiden und mit einer Prise Salz grob zerdrücken.",
-          "z": [
             5,
-            8
+            7
           ],
           "d": [
             {
-              "t": "Avocado öffnen",
-              "x": "Längs rund um den Kern einschneiden und die Hälften gegeneinander drehen. Den Kern mit einem Löffel herausheben, das ist sicherer als mit dem Messer. Fruchtfleisch mit dem Löffel auskratzen."
-            },
-            {
-              "t": "Ist sie reif?",
-              "x": "Sie gibt auf leichten Druck etwas nach. Ist sie noch hart, in dünne Scheiben schneiden statt zerdrücken."
+              "t": "Nicht zu viel Salz",
+              "x": "Der Käse bringt noch Salz mit. Erst einen Streifen Fleisch probieren, dann nachwürzen."
             }
           ]
         },
         {
-          "t": "Alles zusammen erwärmen",
+          "t": "Käse schmelzen",
           "min": 2,
-          "x": "Fleisch zurück in die Pfanne geben und 1 bis 2 Minuten mit dem Gemüse durchwärmen. Die Tortillas nebenbei nach Packung erwärmen.",
+          "x": "Hitze klein stellen. Füllung in der Pfanne in 4 Häufchen teilen, Käsescheiben darauflegen und mit Deckel 1 bis 2 Minuten schmelzen lassen.",
           "z": [
-            0,
-            1,
-            2,
             3
           ],
           "d": [
             {
-              "t": "Tortillas in der Pfanne",
-              "x": "Eine zweite Pfanne ohne Öl auf mittlerer Stufe erhitzen und jede Tortilla etwa 20 Sekunden je Seite erwärmen. In ein sauberes Küchentuch wickeln, dann bleiben sie weich."
+              "t": "Wann ist er richtig?",
+              "x": "Der Käse ist ganz weich und läuft in die Füllung. Dann sofort weiter, sonst wird er zäh."
             },
             {
-              "t": "Tortillas in der Mikrowelle",
-              "x": "Auf einen Teller legen, mit leicht feuchtem Küchenpapier abdecken und 20 bis 30 Sekunden erwärmen."
+              "t": "Kein passender Deckel?",
+              "x": "Einen großen Teller oder Alufolie über die Pfanne legen. Vorsicht, der Teller wird heiß."
             }
           ]
         },
         {
-          "t": "Servieren und rollen",
-          "x": "Tortilla mit Crème fraîche und Avocado bestreichen, Füllung in die Mitte geben und einrollen. Guten Appetit!",
+          "t": "Wraps füllen und rollen",
+          "x": "Wraps kurz erwärmen, je ein Häufchen in die Mitte geben und fest einrollen.",
           "z": [
-            3,
-            5,
-            6
+            4
           ],
           "d": [
             {
+              "t": "Wraps erwärmen",
+              "x": "In der Mikrowelle mit leicht feuchtem Küchenpapier abgedeckt 20 bis 30 Sekunden oder in einer trockenen Pfanne etwa 20 Sekunden je Seite. Kalt reißen sie leicht."
+            },
+            {
               "t": "So hält die Rolle",
-              "x": "Nur etwa 3 EL Füllung als Streifen in die Mitte geben. Das untere Ende einklappen, dann eine Seite darüberschlagen und fest aufrollen."
+              "x": "Füllung als Streifen in die Mitte legen. Links und rechts einklappen, dann von unten über die Füllung schlagen und fest aufrollen."
+            }
+          ]
+        },
+        {
+          "t": "Knusprig braten",
+          "min": 4,
+          "x": "Pfanne auswischen. Wraps mit der Nahtseite nach unten bei mittlerer Hitze ohne Öl etwa 2 Minuten je Seite goldbraun braten. Guten Appetit!",
+          "z": [],
+          "d": [
+            {
+              "t": "Warum die Naht zuerst?",
+              "x": "So klebt der Wrap zusammen und geht nicht mehr auf."
+            },
+            {
+              "t": "Dazu passt",
+              "x": "Ketchup, Mayo oder etwas Senf, wenn du es da hast."
             }
           ]
         }
       ],
-      "tipp": "Reicht für mittags und abends. Pute heute einfrieren und ab dem 24. morgens im Kühlschrank in einer Schüssel auftauen. Für abends die Füllung zügig abgedeckt kalt stellen und in der Pfanne wieder richtig heiß machen. Avocado und Tortillas erst dann frisch vorbereiten."
+      "tipp": "Reicht für mittags und abends, je 2 Wraps. Pute heute einfrieren und ab dem 24. morgens im Kühlschrank in einer Schüssel auftauen. Für abends die Füllung ohne Käse zügig abgedeckt kalt stellen, dann in der Pfanne richtig heiß machen und den Käse frisch darauf schmelzen."
     },
     {
       "id": "penne-arrabbiata-burrata",
