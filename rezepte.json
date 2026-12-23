@@ -1,6 +1,683 @@
 {
-  "stand": "2026-12-19",
+  "stand": "2026-12-23",
   "rezepte": [
+    {
+      "id": "fajitas-pute",
+      "titel": "Fajitas mit Pute aus der Pfanne",
+      "kurz": "Würzige Putenstreifen mit Paprika und Zwiebel in warmen Tortillas",
+      "suche": "Fajitas",
+      "status": "gewaehlt",
+      "erstellt": "2026-12-23T12:00:00",
+      "basis": 2,
+      "standard": 2,
+      "quelle": "Eigenes Rezept von Claude",
+      "preisStand": "23.12.2026",
+      "angebotStand": "Wasgau-Prospekt, gültig 21. bis 24.12.2026",
+      "zeit": 25,
+      "tags": [
+        "Tex-Mex",
+        "1. Weihnachtstag"
+      ],
+      "auslegung": "400 g Putenschnitzel",
+      "zutaten": [
+        {
+          "m": 400,
+          "e": "g",
+          "n": "Putenschnitzel"
+        },
+        {
+          "m": 2,
+          "e": "Stück",
+          "n": "Paprika, rot und gelb"
+        },
+        {
+          "m": 1,
+          "e": "",
+          "n": "Zwiebel"
+        },
+        {
+          "m": 6,
+          "e": "Stück",
+          "n": "Weizentortillas"
+        },
+        {
+          "m": 1,
+          "e": "Tüte",
+          "n": "Fajita-Gewürz"
+        },
+        {
+          "m": 1,
+          "e": "",
+          "n": "Avocado"
+        },
+        {
+          "m": 1,
+          "e": "Becher",
+          "n": "Crème fraîche"
+        },
+        {
+          "m": 2,
+          "e": "EL",
+          "n": "Öl"
+        },
+        {
+          "m": null,
+          "e": "nach Geschmack",
+          "n": "Salz"
+        }
+      ],
+      "einkauf": [
+        {
+          "k": "pute",
+          "abt": "Fleisch",
+          "n": "Premium-Putenschnitzel",
+          "b": 200,
+          "a": "",
+          "pk": "400 g",
+          "pm": 400,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "400 g",
+              "pm": 400,
+              "p": 7.56,
+              "angebot": {
+                "p": 5.16,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "Metzgertheke, 1,29 € je 100 g"
+            }
+          }
+        },
+        {
+          "k": "paprika",
+          "abt": "Obst & Gemüse",
+          "n": "Paprika-Mix",
+          "b": 175,
+          "a": "",
+          "pk": "500-g-Beutel",
+          "pm": 500,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "500-g-Beutel",
+              "pm": 500,
+              "p": null,
+              "angebot": {
+                "p": 2.99,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "zwiebel",
+          "abt": "Obst & Gemüse",
+          "n": "Speisezwiebeln",
+          "b": 50,
+          "a": "",
+          "pk": "1-kg-Beutel",
+          "pm": 1000,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1-kg-Beutel",
+              "pm": 1000,
+              "p": null,
+              "angebot": {
+                "p": 1.29,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              }
+            }
+          }
+        },
+        {
+          "k": "avocado",
+          "abt": "Obst & Gemüse",
+          "n": "Avocado",
+          "b": 0.5,
+          "a": "",
+          "pk": "1 Stück",
+          "pm": 1,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Stück",
+              "pm": 1,
+              "p": null,
+              "angebot": {
+                "p": 2.49,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "mit App 1,99 €, noch leicht fest nehmen"
+            }
+          }
+        },
+        {
+          "k": "creme",
+          "abt": "Kühlregal",
+          "n": "Crème fraîche",
+          "b": 62.5,
+          "a": "",
+          "pk": "Becher, 125 bis 150 g",
+          "pm": 125,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "Becher, 125 bis 150 g",
+              "pm": 125,
+              "p": 1.39,
+              "angebot": {
+                "p": 0.99,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "Dr. Oetker"
+            }
+          }
+        },
+        {
+          "k": "tortilla",
+          "abt": "Konserven & Vorrat",
+          "n": "Weizentortillas",
+          "b": 3,
+          "a": "",
+          "pk": "1 Packung, mind. 6 Stück",
+          "pm": 6,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Packung, mind. 6 Stück",
+              "pm": 6,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "gewuerz",
+          "abt": "Gewürze & Brühe",
+          "n": "Fajita-Gewürz",
+          "b": 0.5,
+          "a": "",
+          "pk": "1 Tüte",
+          "pm": 1,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Tüte",
+              "pm": 1,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "oel",
+          "abt": "Konserven & Vorrat",
+          "n": "Öl",
+          "b": 14,
+          "a": "",
+          "pk": "750 ml",
+          "pm": 750,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "750 ml",
+              "pm": 750,
+              "p": null
+            }
+          },
+          "v": true
+        }
+      ],
+      "schritte": [
+        {
+          "t": "Schnippeln",
+          "min": 10,
+          "x": "Zuerst Paprika und Zwiebel in Streifen schneiden, danach erst das Fleisch. So brauchst du nur ein Brett und nichts Rohes kommt ans Gemüse.",
+          "z": [
+            1,
+            2,
+            0
+          ],
+          "d": [
+            {
+              "t": "Paprika: Streifen, knapp 1 cm breit",
+              "x": "Halbieren, Stiel, Kerne und helle Wände entfernen. Die Hälften mit der Hautseite nach unten legen und längs in knapp 1 cm breite Streifen schneiden."
+            },
+            {
+              "t": "Zwiebel: halbe Ringe, etwa 5 mm",
+              "x": "Schälen, von oben nach unten halbieren und mit der flachen Seite aufs Brett legen. Quer in etwa 5 mm dicke Scheiben schneiden und mit den Fingern auseinanderziehen."
+            },
+            {
+              "t": "Pute: fingerbreite Streifen",
+              "x": "Das Fleisch muss ganz aufgetaut sein. Mit Küchenpapier trocken tupfen und quer zur Faser in etwa 1,5 cm breite und 5 cm lange Streifen schneiden. Quer zur Faser heißt: nicht den feinen Linien im Fleisch folgen, sondern sie durchschneiden. So bleibt es zart."
+            },
+            {
+              "t": "Danach sauber machen",
+              "x": "Brett, Messer und Hände mit heißem Wasser und Spülmittel waschen. Tauwasser wegschütten und Pute nicht abspülen, das verteilt nur Keime."
+            }
+          ]
+        },
+        {
+          "t": "Fleisch würzen",
+          "min": 5,
+          "x": "Putenstreifen in einer Schüssel mit 1 EL Öl und dem Fajita-Gewürz mischen und 5 Minuten stehen lassen.",
+          "z": [
+            0,
+            4,
+            7
+          ],
+          "d": [
+            {
+              "t": "Wie viel Gewürz?",
+              "x": "Erst etwa zwei Drittel der Tüte nehmen, den Rest später zum Gemüse geben. Steht auf der Packung eine andere Menge, halte dich daran."
+            },
+            {
+              "t": "Noch kein Salz",
+              "x": "Fertige Gewürzmischungen enthalten meist schon Salz. Erst am Ende probieren."
+            }
+          ]
+        },
+        {
+          "t": "Pute anbraten",
+          "min": 6,
+          "x": "Große Pfanne stark erhitzen, Fleisch nebeneinander hineinlegen und rundum braun braten. Danach auf einen sauberen Teller legen.",
+          "z": [
+            0
+          ],
+          "d": [
+            {
+              "t": "Wann ist die Pfanne heiß genug?",
+              "x": "Etwa 2 Minuten auf hoher Stufe erhitzen. Ein Fleischstreifen muss sofort laut zischen. Das Öl ist schon am Fleisch, du brauchst kein weiteres."
+            },
+            {
+              "t": "So wird es braun",
+              "x": "2 Minuten nicht bewegen, dann wenden und noch 3 bis 4 Minuten braten. Passt nicht alles nebeneinander, in zwei Runden braten, sonst kocht es im eigenen Saft."
+            },
+            {
+              "t": "Ist die Pute gar?",
+              "x": "Den dicksten Streifen durchschneiden. Er muss innen ganz weiß sein und der Saft klar. Ist noch etwas rosa, 1 bis 2 Minuten weiterbraten."
+            }
+          ]
+        },
+        {
+          "t": "Gemüse braten",
+          "min": 7,
+          "x": "1 EL Öl in dieselbe Pfanne geben. Paprika und Zwiebel bei mittlerer bis hoher Hitze 6 bis 7 Minuten braten, dann das restliche Gewürz unterrühren.",
+          "z": [
+            1,
+            2,
+            7,
+            4
+          ],
+          "d": [
+            {
+              "t": "Wann ist es fertig?",
+              "x": "Die Zwiebel ist weich und an den Rändern braun, die Paprika hat noch leichten Biss und einzelne dunkle Stellen."
+            },
+            {
+              "t": "Es wird zu dunkel?",
+              "x": "Hitze etwas herunterstellen und 2 EL Wasser dazugeben. Damit löst sich auch der braune Belag, der viel Geschmack hat."
+            }
+          ]
+        },
+        {
+          "t": "Avocado vorbereiten",
+          "x": "Während das Gemüse brät: Avocado aufschneiden und mit einer Prise Salz grob zerdrücken.",
+          "z": [
+            5,
+            8
+          ],
+          "d": [
+            {
+              "t": "Avocado öffnen",
+              "x": "Längs rund um den Kern einschneiden und die Hälften gegeneinander drehen. Den Kern mit einem Löffel herausheben, das ist sicherer als mit dem Messer. Fruchtfleisch mit dem Löffel auskratzen."
+            },
+            {
+              "t": "Ist sie reif?",
+              "x": "Sie gibt auf leichten Druck etwas nach. Ist sie noch hart, in dünne Scheiben schneiden statt zerdrücken."
+            }
+          ]
+        },
+        {
+          "t": "Alles zusammen erwärmen",
+          "min": 2,
+          "x": "Fleisch zurück in die Pfanne geben und 1 bis 2 Minuten mit dem Gemüse durchwärmen. Die Tortillas nebenbei nach Packung erwärmen.",
+          "z": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "d": [
+            {
+              "t": "Tortillas in der Pfanne",
+              "x": "Eine zweite Pfanne ohne Öl auf mittlerer Stufe erhitzen und jede Tortilla etwa 20 Sekunden je Seite erwärmen. In ein sauberes Küchentuch wickeln, dann bleiben sie weich."
+            },
+            {
+              "t": "Tortillas in der Mikrowelle",
+              "x": "Auf einen Teller legen, mit leicht feuchtem Küchenpapier abdecken und 20 bis 30 Sekunden erwärmen."
+            }
+          ]
+        },
+        {
+          "t": "Servieren und rollen",
+          "x": "Tortilla mit Crème fraîche und Avocado bestreichen, Füllung in die Mitte geben und einrollen. Guten Appetit!",
+          "z": [
+            3,
+            5,
+            6
+          ],
+          "d": [
+            {
+              "t": "So hält die Rolle",
+              "x": "Nur etwa 3 EL Füllung als Streifen in die Mitte geben. Das untere Ende einklappen, dann eine Seite darüberschlagen und fest aufrollen."
+            }
+          ]
+        }
+      ],
+      "tipp": "Reicht für mittags und abends. Pute heute einfrieren und ab dem 24. morgens im Kühlschrank in einer Schüssel auftauen. Für abends die Füllung zügig abgedeckt kalt stellen und in der Pfanne wieder richtig heiß machen. Avocado und Tortillas erst dann frisch vorbereiten."
+    },
+    {
+      "id": "penne-arrabbiata-burrata",
+      "titel": "Penne Arrabbiata mit Burrata",
+      "kurz": "Scharfe Tomatensauce mit Knoblauch und Chili, dazu cremige Burrata",
+      "suche": "Arrabbiata",
+      "status": "gewaehlt",
+      "erstellt": "2026-12-23T12:00:00",
+      "basis": 2,
+      "standard": 2,
+      "quelle": "Eigenes Rezept von Claude",
+      "preisStand": "23.12.2026",
+      "angebotStand": "Wasgau-Prospekt, gültig 21. bis 24.12.2026",
+      "zeit": 30,
+      "tags": [
+        "scharf",
+        "2. Weihnachtstag"
+      ],
+      "auslegung": "1 Dose Tomaten (400 g)",
+      "zutaten": [
+        {
+          "m": 250,
+          "e": "g",
+          "n": "Penne"
+        },
+        {
+          "m": 400,
+          "e": "g",
+          "n": "Gehackte Tomaten"
+        },
+        {
+          "m": 2,
+          "e": "",
+          "n": "Knoblauchzehen"
+        },
+        {
+          "m": 1,
+          "e": "TL",
+          "n": "Chiliflocken"
+        },
+        {
+          "m": 3,
+          "e": "EL",
+          "n": "Olivenöl"
+        },
+        {
+          "m": 1,
+          "e": "Kugel",
+          "n": "Burrata"
+        },
+        {
+          "m": 1,
+          "e": "Prise",
+          "n": "Zucker"
+        },
+        {
+          "m": null,
+          "e": "nach Geschmack",
+          "n": "Salz und Pfeffer"
+        }
+      ],
+      "einkauf": [
+        {
+          "k": "burrata",
+          "abt": "Kühlregal",
+          "n": "Burrata",
+          "b": 125,
+          "a": "",
+          "pk": "250-g-Becher",
+          "pm": 250,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "250-g-Becher",
+              "pm": 250,
+              "p": null,
+              "angebot": {
+                "p": 1.49,
+                "von": "2026-12-21",
+                "bis": "2026-12-24"
+              },
+              "a": "Rewe, nicht in jedem Markt"
+            }
+          }
+        },
+        {
+          "k": "knobl",
+          "abt": "Obst & Gemüse",
+          "n": "Knoblauch",
+          "b": 1,
+          "a": "",
+          "pk": "1 Knolle",
+          "pm": 8,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Knolle",
+              "pm": 8,
+              "p": 0.99,
+              "ca": true
+            }
+          }
+        },
+        {
+          "k": "penne",
+          "abt": "Konserven & Vorrat",
+          "n": "Penne",
+          "b": 125,
+          "a": "",
+          "pk": "500 g",
+          "pm": 500,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "500 g",
+              "pm": 500,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "tomaten",
+          "abt": "Konserven & Vorrat",
+          "n": "Gehackte Tomaten",
+          "b": 200,
+          "a": "",
+          "pk": "1 Dose, 400 g",
+          "pm": 400,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Dose, 400 g",
+              "pm": 400,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "chili",
+          "abt": "Gewürze & Brühe",
+          "n": "Chiliflocken",
+          "b": 0.5,
+          "a": "",
+          "pk": "1 Dose",
+          "pm": 20,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Dose",
+              "pm": 20,
+              "p": null
+            }
+          }
+        },
+        {
+          "k": "olivenoel",
+          "abt": "Konserven & Vorrat",
+          "n": "Olivenöl",
+          "b": 20,
+          "a": "",
+          "pk": "1 Flasche",
+          "pm": 500,
+          "p": null,
+          "laeden": {
+            "wasgau": {
+              "pk": "1 Flasche",
+              "pm": 500,
+              "p": null
+            }
+          },
+          "v": true
+        }
+      ],
+      "schritte": [
+        {
+          "t": "Vorbereiten",
+          "min": 5,
+          "x": "Burrata aus dem Kühlschrank nehmen. Knoblauch schälen und in dünne Scheiben schneiden.",
+          "z": [
+            5,
+            2
+          ],
+          "d": [
+            {
+              "t": "Knoblauch: dünne Scheiben",
+              "x": "Zehe mit der flachen Messerseite andrücken, dann geht die Schale leicht ab. Quer in etwa 1 bis 2 mm dünne Scheiben schneiden."
+            },
+            {
+              "t": "Warum die Burrata jetzt schon?",
+              "x": "Nicht mehr eiskalt schmeckt sie cremiger und kühlt die Nudeln nicht so stark ab. Bis zum Servieren in der Packung lassen."
+            }
+          ]
+        },
+        {
+          "t": "Knoblauch und Chili anbraten",
+          "min": 2,
+          "x": "Olivenöl in einer Pfanne bei mittlerer bis niedriger Hitze erwärmen. Knoblauch und Chiliflocken 1 bis 2 Minuten sanft braten.",
+          "z": [
+            4,
+            2,
+            3
+          ],
+          "d": [
+            {
+              "t": "Wann ist es richtig?",
+              "x": "Der Knoblauch duftet und ist höchstens hellgelb. Wird er braun, schmeckt er bitter. Dann lieber neu anfangen."
+            },
+            {
+              "t": "Wie scharf?",
+              "x": "1 TL Chiliflocken ist für 2 Portionen schon richtig scharf. Milder: erst einen halben nehmen und später nachlegen."
+            }
+          ]
+        },
+        {
+          "t": "Sauce köcheln",
+          "min": 15,
+          "x": "Tomaten, Zucker und etwas Salz dazugeben. Offen bei mittlerer Hitze etwa 15 Minuten köcheln und ab und zu umrühren.",
+          "z": [
+            1,
+            6,
+            7
+          ],
+          "d": [
+            {
+              "t": "Vorsicht beim Angießen",
+              "x": "Pfanne kurz vom Herd ziehen, dann die Tomaten hineingeben. So spritzt das heiße Öl weniger."
+            },
+            {
+              "t": "Wann ist die Sauce fertig?",
+              "x": "Es steigen kleine Blasen auf und die Sauce wird dicker. Ziehst du den Löffel über den Boden, bleibt kurz eine Spur stehen."
+            }
+          ]
+        },
+        {
+          "t": "Nudeln kochen",
+          "min": 10,
+          "x": "Während die Sauce köchelt: 2,5 Liter Wasser im Topf aufkochen, 1 gehäuften TL Salz je Liter dazugeben und die Penne nach Packung kochen.",
+          "z": [
+            0,
+            7
+          ],
+          "d": [
+            {
+              "t": "Wann sind sie gar?",
+              "x": "1 Minute vor der Packungszeit eine Nudel probieren. Sie soll noch leichten Biss haben, aber innen nicht mehr weiß und hart sein."
+            },
+            {
+              "t": "Nudelwasser aufheben",
+              "x": "Vor dem Abgießen eine halbe Tasse Kochwasser abschöpfen. Es macht die Sauce später sämig."
+            }
+          ]
+        },
+        {
+          "t": "Nudeln in die Pfanne",
+          "min": 1,
+          "x": "Penne abgießen, zur Sauce in die Pfanne geben und 1 Minute durchschwenken. Bei Bedarf etwas Nudelwasser dazugeben.",
+          "z": [
+            0
+          ],
+          "d": [
+            {
+              "t": "Zu trocken?",
+              "x": "Nudelwasser löffelweise unterrühren, bis die Sauce glänzt und an den Nudeln haftet."
+            }
+          ]
+        },
+        {
+          "t": "Abschmecken",
+          "x": "Probieren und mit Salz, Pfeffer oder mehr Chili nachwürzen.",
+          "z": [
+            7,
+            3
+          ],
+          "d": [
+            {
+              "t": "Was fehlt noch?",
+              "x": "Flach: etwas Salz. Zu sauer: noch eine kleine Prise Zucker. Nicht scharf genug: ein paar Chiliflocken einrühren und 1 Minute warten."
+            }
+          ]
+        },
+        {
+          "t": "Mit Burrata servieren",
+          "x": "Penne auf den Teller geben, die halbe Burrata darauf zerteilen und mit etwas Olivenöl beträufeln. Guten Appetit!",
+          "z": [
+            5,
+            4
+          ],
+          "d": [
+            {
+              "t": "Burrata teilen",
+              "x": "Kugel abtropfen lassen und auf einem Teller halbieren, denn innen ist sie flüssig. Die zweite Hälfte abgedeckt kalt stellen und am nächsten Tag essen."
+            }
+          ]
+        }
+      ],
+      "tipp": "Reicht für 2 Portionen, die zweite ist für Sonntag. Am besten nur die halbe Nudelmenge kochen und die halbe Sauce im Kühlschrank aufheben. Sonntag dann Nudeln frisch kochen und die Sauce richtig heiß machen."
+    },
     {
       "id": "raeubertopf-gewuerzgurken",
       "titel": "Räubertopf mit Gewürzgurken",
