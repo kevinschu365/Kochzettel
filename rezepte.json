@@ -12,7 +12,7 @@
       "standard": 2,
       "quelle": "Eigenes Rezept von Claude",
       "preisStand": "23.12.2026",
-      "angebotStand": "Wasgau-Prospekt, gültig 21. bis 24.12.2026",
+      "angebotStand": "Aldi-Süd-Website vom 23.12. und Wasgau-Prospekt, gültig 21. bis 24.12.2026",
       "zeit": 25,
       "tags": [
         "Tex-Mex",
@@ -77,6 +77,13 @@
           "pm": 400,
           "p": null,
           "laeden": {
+            "aldi": {
+              "n": "Putenschnitzel",
+              "a": "Meine Metzgerei, Kühlregal",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 6.99
+            },
             "wasgau": {
               "pk": "400 g",
               "pm": 400,
@@ -100,6 +107,13 @@
           "pm": 500,
           "p": null,
           "laeden": {
+            "aldi": {
+              "n": "Paprika rot",
+              "a": "Natur Lieblinge",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 1.59
+            },
             "wasgau": {
               "pk": "500-g-Beutel",
               "pm": 500,
@@ -122,6 +136,13 @@
           "pm": 1000,
           "p": null,
           "laeden": {
+            "aldi": {
+              "n": "Speisezwiebeln rot",
+              "a": "Natur Lieblinge",
+              "pk": "1 kg",
+              "pm": 1000,
+              "p": 1.29
+            },
             "wasgau": {
               "pk": "1-kg-Beutel",
               "pm": 1000,
@@ -144,6 +165,10 @@
           "pm": 1,
           "p": null,
           "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
             "wasgau": {
               "pk": "1 Stück",
               "pm": 1,
@@ -167,6 +192,13 @@
           "pm": 125,
           "p": null,
           "laeden": {
+            "aldi": {
+              "n": "Creme leicht, Pur",
+              "a": "Milsani",
+              "pk": "200 g",
+              "pm": 200,
+              "p": 0.69
+            },
             "wasgau": {
               "pk": "Becher, 125 bis 150 g",
               "pm": 125,
@@ -190,6 +222,11 @@
           "pm": 6,
           "p": null,
           "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen",
+              "n": "Weizentortillas (Wraps)"
+            },
             "wasgau": {
               "pk": "1 Packung, mind. 6 Stück",
               "pm": 6,
@@ -207,6 +244,10 @@
           "pm": 1,
           "p": null,
           "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
             "wasgau": {
               "pk": "1 Tüte",
               "pm": 1,
@@ -393,7 +434,7 @@
       "standard": 2,
       "quelle": "Eigenes Rezept von Claude",
       "preisStand": "23.12.2026",
-      "angebotStand": "Wasgau-Prospekt, gültig 21. bis 24.12.2026",
+      "angebotStand": "Aldi-Süd-Website vom 23.12. und Wasgau-Prospekt, gültig 21. bis 24.12.2026",
       "zeit": 30,
       "tags": [
         "scharf",
@@ -453,6 +494,12 @@
           "pm": 250,
           "p": null,
           "laeden": {
+            "aldi": {
+              "a": "Cucina",
+              "pk": "125 g",
+              "pm": 125,
+              "p": 1.89
+            },
             "wasgau": {
               "pk": "250-g-Becher",
               "pm": 250,
@@ -476,6 +523,10 @@
           "pm": 8,
           "p": null,
           "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
             "wasgau": {
               "pk": "1 Knolle",
               "pm": 8,
@@ -494,6 +545,12 @@
           "pm": 500,
           "p": null,
           "laeden": {
+            "aldi": {
+              "a": "Cucina",
+              "pk": "500 g",
+              "pm": 500,
+              "p": 0.59
+            },
             "wasgau": {
               "pk": "500 g",
               "pm": 500,
@@ -511,6 +568,13 @@
           "pm": 400,
           "p": null,
           "laeden": {
+            "aldi": {
+              "n": "Bio-Tomaten gehackt",
+              "a": "Bio, Sorte Natur",
+              "pk": "400 g",
+              "pm": 400,
+              "p": 0.65
+            },
             "wasgau": {
               "pk": "1 Dose, 400 g",
               "pm": 400,
@@ -528,6 +592,10 @@
           "pm": 20,
           "p": null,
           "laeden": {
+            "aldi": {
+              "p": null,
+              "a": "online nicht gefunden, im Markt schauen"
+            },
             "wasgau": {
               "pk": "1 Dose",
               "pm": 20,
